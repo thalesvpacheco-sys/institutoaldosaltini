@@ -1,0 +1,23 @@
+{
+  "name": "instituto-aldo-saltini",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "build:artefato": "cross-env PREVIEW_ARTEFATO=1 astro build --outDir dist-artefato && node scripts/relativizar.mjs dist-artefato"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource/jost": "^5.3.0",
+    "@fontsource/lato": "^5.3.0",
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "cross-env": "^10.1.0",
+    "typescript": "^6.0.3"
+  }
+}

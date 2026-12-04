@@ -1,0 +1,30 @@
+---
+// Manifesto com palavras que acendem na rolagem + panorama com parallax (vitrine "manifesto").
+import Foto from '../Foto.astro';
+import Icone from '../Icone.astro';
+import { HOME } from '../../data/copy';
+---
+<section class="exp g" aria-labelledby="exp-tit">
+  <div class="exp-tx">
+    <h2 id="exp-tit" class="rot">{HOME.experienciaTitulo}</h2>
+    <div>
+      <p class="exp-frase" data-palavras>{HOME.experiencia}</p>
+      <a class="btn btn-e exp-cta" href="#tratamentos">{HOME.cta} <Icone nome="seta" /></a>
+    </div>
+  </div>
+  <figure class="exp-pan w-cheia" data-par>
+    <Foto src="sobre2.jpg" alt="Corredor do Instituto com revestimento de madeira, lustres e poltronas de espera" sizes="100vw" widths={[768, 1200]} />
+  </figure>
+</section>
+
+<style>
+  .exp { padding-top: clamp(80px, 9vw, 150px); background: var(--papel); }
+  .exp-tx { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 24px; }
+  .exp-tx h2.rot { align-self: start; margin-top: 14px; font-family: var(--f-texto); letter-spacing: 0.06em; text-wrap: wrap; }
+  .exp-frase { font: 300 clamp(28px, 3.2vw, 52px)/1.2 var(--f-titulo); letter-spacing: -0.015em; text-wrap: pretty; }
+  .exp-frase :global(.w) { opacity: var(--o, 0.16); transition: opacity 0.25s linear; }
+  .exp-cta { margin-top: 40px; }
+  .exp-pan { position: relative; margin-top: clamp(60px, 8vw, 120px); height: clamp(280px, 38vw, 620px); overflow: hidden; }
+  .exp-pan :global(img) { position: absolute; left: 0; top: -15%; width: 100%; height: 130%; object-fit: cover; object-position: 50% 60%; translate: 0 var(--py, 0px); }
+  @media (max-width: 900px) { .exp-tx { grid-template-columns: minmax(0, 1fr); } }
+</style>

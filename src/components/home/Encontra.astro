@@ -1,0 +1,37 @@
+---
+// "O que você encontra por aqui?" (vitrine "infraestrutura"): foto sangrando à esquerda
+// e lista com marcadores em losango.
+import Foto from '../Foto.astro';
+import { HOME } from '../../data/copy';
+---
+<section class="enc g12" aria-labelledby="enc-tit">
+  <figure class="enc-fig" data-par>
+    <Foto src="equipe-scanner.jpg" alt="Dr. Aldo Saltini e duas dentistas da equipe ao lado de um tablet que mostra o planejamento digital de um sorriso" sizes="(max-width: 900px) 100vw, 55vw" widths={[480, 768, 1080, 1200]} />
+  </figure>
+  <div class="enc-tx">
+    <h2 id="enc-tit" class="t-m">{HOME.encontraTitulo}</h2>
+    <ul>
+      {HOME.encontra.map((i) => (
+        <li><strong>{i.titulo}:</strong> {i.texto}</li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .enc { padding-block: clamp(80px, 9vw, 140px); background: var(--areia); align-items: center; row-gap: 40px; }
+  .enc-fig { grid-column: 1 / 8; aspect-ratio: 3 / 2.2; position: relative; overflow: hidden; border-radius: 0 var(--raio) var(--raio) 0; }
+  .enc-fig :global(img) { position: absolute; inset: -6% 0; width: 100%; height: 112%; object-fit: cover; translate: 0 var(--py, 0px); }
+  .enc-tx { grid-column: 9 / 14; display: grid; gap: 22px; }
+  .enc ul { display: grid; }
+  .enc li { position: relative; padding: 15px 0 15px 24px; border-bottom: 1px solid rgba(28, 28, 28, 0.14); font-size: 16px; color: var(--suave); transition: padding 0.4s var(--ease); }
+  .enc li:first-child { border-top: 1px solid rgba(28, 28, 28, 0.14); }
+  .enc li strong { color: var(--tinta); font-weight: 700; }
+  .enc li::before { content: ''; position: absolute; left: 2px; top: 24px; width: 7px; height: 7px; border: 1.5px solid var(--cobre); rotate: 45deg; transition: background 0.3s; }
+  .enc li:hover { padding-left: 30px; }
+  .enc li:hover::before { background: var(--coral); border-color: var(--coral); }
+  @media (max-width: 900px) {
+    .enc-fig { grid-column: 1 / 14; }
+    .enc-tx { grid-column: 2 / 14; }
+  }
+</style>

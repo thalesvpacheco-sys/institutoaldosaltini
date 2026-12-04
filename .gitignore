@@ -1,0 +1,26 @@
+# dependências e build
+node_modules/
+dist/
+dist-artefato/
+.astro/
+
+# protótipos de outro cliente: nunca publicar
+referencias/
+
+# ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# configurações locais do Claude Code
+.claude/settings.local.json
+
+# material interno (repositório público): fica só na máquina
+PROMPT.md
+docs/
+.claude/
