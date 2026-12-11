@@ -1,0 +1,17 @@
+---
+import Foto from '../Foto.astro';
+import { RECORTES } from '../../data/copy';
+import { whats } from '../../data/site';
+---
+<section class="bn-w" aria-label="Instituto Aldo Saltini">
+  <div class="bn-fr" id="bn">
+    <div class="bn-par">
+      <Foto src="banner-equipe.jpg" alt="Dr. Aldo Saltini e a equipe analisando o planejamento do sorriso em um tablet" sizes="(max-width: 900px) 100vw, 90vw" widths={[768, 1080, 1343]} />
+    </div>
+    <div class="bn-tx">
+      <p class="k">Planejamento do sorriso</p>
+      <h2 class="d">{RECORTES.bannerTitulo}</h2>
+      <a class="bt cl" href={whats()} target="_blank" rel="noopener">Agende sua avaliação</a>
+    </div>
+  </div>
+</section>

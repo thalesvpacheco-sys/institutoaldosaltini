@@ -1,0 +1,72 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import CtaFinal from '../../components/CtaFinal.astro';
+import Foto from '../../components/Foto.astro';
+import { GRUPO, HOME } from '../../data/copy';
+import { EQUIPE } from '../../data/equipe';
+import { SITE, UNIDADES } from '../../data/site';
+
+const trilha = [{ nome: 'O Instituto', href: '/o-instituto-aldo-saltini/' }];
+const ld = [
+  {
+    '@type': 'AboutPage',
+    '@id': `${SITE.url}/o-instituto-aldo-saltini/#pagina`,
+    url: `${SITE.url}/o-instituto-aldo-saltini/`,
+    name: 'O Instituto Aldo Saltini',
+    inLanguage: 'pt-BR',
+    about: { '@id': `${SITE.url}/#instituto` },
+  },
+  ...EQUIPE.map((m) => ({
+    '@type': 'Person',
+    name: m.nome,
+    jobTitle: m.funcao,
+    identifier: m.registro,
+    worksFor: { '@id': `${SITE.url}/#instituto` },
+  })),
+];
+---
+<Base
+  title="O Instituto Aldo Saltini | Odontologia digital em Goiânia"
+  description="Conheça o Instituto Aldo Saltini, pioneiro em odontologia digital em Goiás, sob a direção do Dr. Aldo Saltini (CRO-GO 6655), e a equipe que atende em Goiânia e Aparecida."
+  trilha={trilha}
+  ld={ld}
+>
+  <PageHead trilha={trilha} rotulo={GRUPO.rotulo} titulo={GRUPO.titulo} lead={GRUPO.texto[0]} />
+
+  <section class="g6 sec" aria-label="A história do Instituto">
+    <div class="fr duo-f rv"><Foto src="sobre2.jpg" alt="Recepção do Instituto Aldo Saltini, com painéis de madeira e lustres" sizes="(max-width: 900px) 100vw, 50vw" widths={[768, 1080, 1440]} posicao="55% 50%" /></div>
+    <div class="duo-t rv">
+      <p class="p">{GRUPO.texto[1]}</p>
+      <p class="p">{GRUPO.texto[2]}</p>
+    </div>
+  </section>
+
+  <section class="g6 sec-e" aria-labelledby="enc-tit">
+    <div class="sec-t"><p class="k">O Instituto</p><h2 id="enc-tit" class="d d-m">{HOME.encontraTitulo}</h2></div>
+    <div class="sec-c"><p class="p">{HOME.intro[1]}</p></div>
+    <div class="fl">
+      {HOME.encontra.map((i) => <div class="rv"><h3 class="d">{i.titulo}</h3><p>{i.texto.charAt(0).toUpperCase() + i.texto.slice(1)}</p></div>)}
+    </div>
+  </section>
+
+  <section class="g6 eq" aria-labelledby="eq-tit">
+    <div class="eq-h"><p class="k">Equipe</p><h2 id="eq-tit" class="d d-m">{GRUPO.equipeTitulo.replace(':', '')}</h2></div>
+    {EQUIPE.map((m) => (
+      <figure class="pf rv">
+        <div class="fr"><Foto src={m.foto} alt={m.nome} sizes="(max-width: 900px) 100vw, 30vw" widths={[480, 600]} /></div>
+        <figcaption><h3 class="d">{m.nome}</h3><p>{m.funcao} · {m.registro}</p></figcaption>
+      </figure>
+    ))}
+  </section>
+
+  <section class="g6 sec escuro" aria-labelledby="exp-tit">
+    <div class="sec-t"><p class="k">Experiência</p><h2 id="exp-tit" class="d d-m">{HOME.experienciaTitulo}</h2></div>
+    <div class="sec-c"><p class="p">{HOME.experiencia}</p>
+      <p class="p">Unidades em {UNIDADES.map((u) => u.nome).join(' e ')}.</p>
+      <a class="lk" href="/contato/" style="justify-self:start">Endereços e contato</a>
+    </div>
+  </section>
+
+  <CtaFinal />
+</Base>

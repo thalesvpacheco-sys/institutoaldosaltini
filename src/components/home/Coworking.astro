@@ -1,66 +1,14 @@
 ---
-// Co-working: edição com foto sangrando à direita + três modalidades em colunas.
-import Foto from '../Foto.astro';
-import Icone from '../Icone.astro';
 import { COWORKING } from '../../data/copy';
 import { whats } from '../../data/site';
 ---
-<section class="cw" id="coworking" aria-labelledby="cw-tit">
-  <div class="cw-top g12" data-revela>
-    <div class="cw-tx">
-      <h2 id="cw-tit" class="t-m cw-tit">{COWORKING.titulo}</h2>
-      {COWORKING.texto.map((p, i) => <p class:list={{ lead: i === 0 }}>{p}</p>)}
+<section id="coworking" class="cw" aria-labelledby="c-tit">
+  <div class="g6">
+    <div class="cw-t col-a"><p class="k">{COWORKING.rotulo}</p><h2 id="c-tit" class="d d-m">{COWORKING.titulo}</h2></div>
+    <div class="cw-i"><p class="p">{COWORKING.texto[1]}</p></div>
+    <div class="cw-m">
+      {COWORKING.modalidades.map((m) => <div><h3 class="d">{m.nome}</h3><p>{m.texto}</p></div>)}
     </div>
-    <figure class="cw-fig">
-      <Foto src="banner-instituto.jpg" alt="Recepção com balcão de madeira clara, plantas e duas atendentes recebendo uma paciente" sizes="(max-width: 900px) 100vw, 50vw" widths={[480, 768, 1080, 1440]} />
-      <figcaption>Imagem provisória</figcaption>
-    </figure>
-  </div>
-
-  <div class="g">
-    <div class="cw-mod w-ampla">
-      <h3 class="t-m">{COWORKING.modalidadesTitulo}</h3>
-      <ul>
-        {COWORKING.modalidades.map((m) => (
-          <li><strong>{m.nome}</strong><p>{m.texto}</p></li>
-        ))}
-      </ul>
-      <div class="cw-pe">
-        <div>
-          <p class="cw-pe-tit">{COWORKING.conversaTitulo}</p>
-          <p>{COWORKING.conversa}</p>
-        </div>
-        <a class="btn btn-e" href={whats('Olá! Tenho interesse em alugar um espaço no Co-Working Salt.')} target="_blank" rel="noopener">{COWORKING.cta} <Icone nome="seta" /></a>
-      </div>
-    </div>
+    <div class="cw-f"><a class="lk" href="/coworking/">Conheça o Co-Working Salt</a><a class="bt" href={whats('Olá! Tenho interesse em alugar um espaço no Co-Working Salt.')} target="_blank" rel="noopener">{COWORKING.cta}</a></div>
   </div>
 </section>
-
-<style>
-  .cw { padding-block: clamp(80px, 9vw, 150px); background: var(--areia); }
-  .cw-top { align-items: center; row-gap: 40px; }
-  .cw-tx { grid-column: 2 / 8; padding-right: clamp(0px, 3vw, 48px); display: grid; gap: 20px; }
-  .cw-tit { font-size: clamp(30px, 3.3vw, 50px); }
-  .cw-tx p:not(.rot):not(.lead) { color: var(--suave); }
-  .cw-fig { grid-column: 8 / 15; align-self: center; position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--raio) 0 0 var(--raio); }
-  .cw-fig :global(img) { width: 100%; height: 100%; object-fit: cover; scale: 1.1; transition: scale 1.6s var(--ease); }
-  .cw-fig figcaption { position: absolute; left: 14px; top: 14px; padding: 5px 10px; border-radius: var(--raio-p); background: rgba(28, 28, 28, 0.72); color: var(--claro); font-size: 12px; }
-  :global(.js) .cw-top:not(.visto) .cw-fig { clip-path: inset(0 0 22% 0); }
-  .cw-fig { transition: clip-path 1.4s var(--ease2); }
-  .cw-top.visto .cw-fig :global(img) { scale: 1.02; }
-  .cw-mod { margin-top: clamp(64px, 8vw, 120px); display: grid; gap: 32px; }
-  .cw-mod ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid rgba(28, 28, 28, 0.16); }
-  .cw-mod li { padding: 28px 32px 8px 0; display: grid; gap: 10px; align-content: start; }
-  .cw-mod li + li { padding-left: 32px; border-left: 1px solid rgba(28, 28, 28, 0.16); }
-  .cw-mod strong { font: 400 26px/1.15 var(--f-titulo); letter-spacing: -0.01em; }
-  .cw-mod li p { color: var(--suave); font-size: 16px; }
-  .cw-pe { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px 40px; padding: 28px 0; border-top: 1px solid rgba(28, 28, 28, 0.16); border-bottom: 1px solid rgba(28, 28, 28, 0.16); }
-  .cw-pe-tit { font: 400 clamp(22px, 2vw, 30px)/1.2 var(--f-titulo); }
-  .cw-pe p:not(.cw-pe-tit) { color: var(--suave); }
-  @media (max-width: 900px) {
-    .cw-tx { grid-column: 2 / 14; }
-    .cw-fig { grid-column: 2 / 15; }
-    .cw-mod ul { grid-template-columns: minmax(0, 1fr); }
-    .cw-mod li, .cw-mod li + li { padding: 22px 0; border-left: 0; border-bottom: 1px solid rgba(28, 28, 28, 0.16); }
-  }
-</style>

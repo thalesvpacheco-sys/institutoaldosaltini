@@ -1,62 +1,23 @@
 ---
-// Tratamentos: cabeçalho em duas colunas (vitrine "coleção") + lista de 8 especialidades
-// e as 5 frentes de cuidado. Liga cada item à página /tratamentos/.
-import Foto from '../Foto.astro';
-import Icone from '../Icone.astro';
-import { TRATAMENTOS } from '../../data/copy';
+import { TRATAMENTOS, RECORTES } from '../../data/copy';
 import { whats } from '../../data/site';
 ---
-<section class="tra g" id="tratamentos" aria-labelledby="tra-tit">
-  <div class="tra-cab w-ampla">
-    <div>
-      <h2 id="tra-tit" class="t-l">{TRATAMENTOS.titulo}</h2>
-    </div>
-    <p class="lead">{TRATAMENTOS.intro}</p>
-  </div>
-
-  <div class="tra-corpo w-ampla">
-    <figure class="tra-fig">
-      <Foto src="banner-interno-servico-instituto.jpg" alt="Paciente sorrindo na cadeira durante atendimento odontológico" sizes="(max-width: 900px) 100vw, 30vw" widths={[480, 600]} />
-      <figcaption>Imagem ilustrativa</figcaption>
-    </figure>
-    <div>
-      <h3 class="tra-sub">{TRATAMENTOS.listaTitulo}</h3>
-      <ul class="tra-lista">
-        {TRATAMENTOS.lista.map((t) => (
-          <li><a href={`/tratamentos/#${t.id}`}><span>{t.nome}</span><Icone nome="seta" tam={18} /></a></li>
-        ))}
-      </ul>
-    </div>
-    <div class="tra-etapas">
-      <h3 class="tra-sub">{TRATAMENTOS.etapasTitulo}</h3>
-      <ul>{TRATAMENTOS.etapas.map((e) => <li>{e}</li>)}</ul>
-      <a class="btn btn-a" href={whats()} target="_blank" rel="noopener">{TRATAMENTOS.cta} <Icone nome="seta" /></a>
+<section id="tratamentos" class="trat escuro" aria-labelledby="t-tit">
+  <div class="g6">
+    <div class="trat-t col-a"><p class="k">Tratamentos</p><h2 id="t-tit" class="d d-m">{TRATAMENTOS.titulo}</h2></div>
+    <div class="trat-i"><p class="p">{TRATAMENTOS.intro}</p></div>
+    <ul class="trat-l" id="trat-l">
+      {TRATAMENTOS.lista.map((t, i) => (
+        <li class="row-li">
+          <a class="row" href={whats(`Olá! Gostaria de saber mais sobre ${t.nome.toLowerCase()}.`)} target="_blank" rel="noopener">
+            <span class="n">{String(i + 1).padStart(2, '0')}</span><span class="t">{t.nome}</span><span class="a" aria-hidden="true">→</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <div class="trat-f">
+      <p class="p">{RECORTES.casosSelecionados}</p>
+      <div class="trat-bt"><a class="lk" href="/tratamentos/">Ver todos os tratamentos</a><a class="bt cl" href={whats()} target="_blank" rel="noopener">{TRATAMENTOS.cta}</a></div>
     </div>
   </div>
 </section>
-
-<style>
-  .tra { padding-block: clamp(80px, 9vw, 150px); background: var(--papel); border-top: 1px solid var(--linha); }
-  .tra-cab { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 28px 64px; align-items: end; margin-bottom: clamp(48px, 6vw, 88px); }
-  .tra-cab > div { display: grid; gap: 18px; }
-  .tra-corpo { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 5fr) minmax(0, 4fr); gap: 40px clamp(32px, 4vw, 64px); align-items: start; }
-  .tra-fig { position: relative; aspect-ratio: 3 / 4; overflow: hidden; border-radius: var(--raio); }
-  .tra-fig :global(img) { width: 100%; height: 100%; object-fit: cover; }
-  .tra-fig figcaption { position: absolute; left: 12px; bottom: 12px; padding: 4px 10px; border-radius: var(--raio-p); background: rgba(28, 28, 28, 0.7); color: var(--claro); font-size: 12px; }
-  .tra-sub { font: 700 14px/1.4 var(--f-texto); letter-spacing: 0.01em; color: var(--suave); margin-bottom: 14px; text-wrap: wrap; }
-  .tra-lista a { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 58px; border-top: 1px solid var(--linha); font: 300 clamp(20px, 1.7vw, 25px)/1.2 var(--f-titulo); transition: padding 0.4s var(--ease), color 0.3s; }
-  .tra-lista li:last-child a { border-bottom: 1px solid var(--linha); }
-  .tra-lista a :global(svg) { flex: none; opacity: 0.35; transition: opacity 0.3s, translate 0.35s var(--ease); }
-  .tra-lista a:hover { padding-left: 10px; color: var(--cobre); }
-  .tra-lista a:hover :global(svg) { opacity: 1; translate: 4px 0; }
-  .tra-etapas { display: grid; gap: 4px; padding: 28px; border-radius: var(--raio); background: var(--carvao); color: var(--claro); }
-  .tra-etapas .tra-sub { color: var(--claro); font: 400 22px/1.2 var(--f-titulo); letter-spacing: -0.01em; }
-  .tra-etapas li { position: relative; padding: 9px 0 9px 22px; border-bottom: 1px solid var(--linha-e); color: var(--claro-suave); font-size: 15.5px; }
-  .tra-etapas li::before { content: ''; position: absolute; left: 1px; top: 18px; width: 6px; height: 6px; background: var(--grad); rotate: 45deg; }
-  .tra-etapas .btn { margin-top: 22px; }
-  @media (max-width: 1100px) {
-    .tra-corpo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-    .tra-fig { display: none; }
-  }
-  @media (max-width: 900px) { .tra-cab, .tra-corpo { grid-template-columns: minmax(0, 1fr); } }
-</style>

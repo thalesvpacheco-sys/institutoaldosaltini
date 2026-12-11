@@ -1,27 +1,18 @@
 ---
-// Assinatura provisória: o monograma "AS" do favicon redesenhado em SVG + nome em Jost.
+// Assinatura provisória: monograma "AS" do favicon redesenhado em SVG + nome.
 // Substituir quando o cliente enviar o logo em vetor.
-interface Props { class?: string }
-const { class: cls } = Astro.props;
+interface Props { id?: string; class?: string }
+const { id = 'lg', class: cls } = Astro.props;
 ---
 <span class:list={['logo', cls]}>
-  <svg class="logo-mono" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+  <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
     <defs>
-      <linearGradient id="logo-grad" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0" stop-color="#ebbd3e" /><stop offset="1" stop-color="#ff9765" />
-      </linearGradient>
+      <linearGradient id={id} x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ebbd3e" /><stop offset="1" stop-color="#ff9765" /></linearGradient>
     </defs>
-    <rect width="32" height="64" fill="url(#logo-grad)" />
+    <rect width="32" height="64" fill={`url(#${id})`} />
     <rect x="32" width="32" height="64" fill="#5d5d5d" />
     <path d="M7.5 47 16 17l8.5 30M10.6 37h10.8" fill="none" stroke="#fff" stroke-width="2.2" />
     <path d="M51.5 21.5c-1.4-2.6-4-4-7.4-4-4.2 0-7 2.3-7 5.6 0 7.8 15.2 4.4 15.2 13.6 0 3.8-3.2 6.6-8 6.6-4 0-7-1.8-8.4-4.8" fill="none" stroke="#fff" stroke-width="2.2" />
   </svg>
-  <span class="logo-txt"><small>Instituto</small>Aldo Saltini</span>
+  <span><small>Instituto</small> <b>Aldo Saltini</b></span>
 </span>
-
-<style>
-  .logo { display: inline-flex; align-items: center; gap: 11px; line-height: 1; }
-  .logo-mono { width: 36px; height: 36px; border-radius: 3px; flex: none; }
-  .logo-txt { display: grid; gap: 2px; font: 400 19px/1 var(--f-titulo); letter-spacing: -0.01em; white-space: nowrap; }
-  .logo-txt small { font: 500 10.5px/1 var(--f-texto); letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.8; }
-</style>

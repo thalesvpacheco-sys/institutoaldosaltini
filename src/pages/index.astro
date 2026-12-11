@@ -1,13 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hero from '../components/home/Hero.astro';
-import Fatos from '../components/home/Fatos.astro';
-import Apresentacao from '../components/home/Apresentacao.astro';
-import Encontra from '../components/home/Encontra.astro';
-import Experiencia from '../components/home/Experiencia.astro';
+import Manifesto from '../components/home/Manifesto.astro';
+import Historia from '../components/home/Historia.astro';
 import Tratamentos from '../components/home/Tratamentos.astro';
 import Equipe from '../components/home/Equipe.astro';
 import Coworking from '../components/home/Coworking.astro';
+import Banner from '../components/home/Banner.astro';
 import Contato from '../components/home/Contato.astro';
 ---
 <Base
@@ -15,16 +14,11 @@ import Contato from '../components/home/Contato.astro';
   description="Facetas, lentes de contato dental, ortodontia, implantes e reabilitação oral em Goiânia e Aparecida de Goiânia. Pioneiro em odontologia digital em Goiás."
 >
   <Hero />
-  <Fatos />
-  <Apresentacao />
-  <Encontra />
-  <Experiencia />
+  <Manifesto />
+  <Historia />
   <Tratamentos />
   <Equipe />
   <Coworking />
+  <Banner />
   <Contato />
 </Base>
-
-<script>
-  import '../scripts/animacoes.ts';
-</script>

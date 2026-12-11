@@ -1,5 +1,5 @@
 // Copy do cliente, transcrita sem alterações de docs/copy-novo-site.docx.
-// Não invente texto aqui: o que faltar entra como [PENDENTE: ...].
+// Não invente texto aqui. O que não vier do cliente fica fora do site.
 
 export const HOME = {
   titulo: 'Odontologia digital e cuidado em cada detalhe',
@@ -81,3 +81,20 @@ export const COWORKING = {
 
 // Texto do site atual (/contato/), conferido.
 export const CONTATO_TEXTO = 'Entre em contato para conhecer os nossos serviços.';
+
+// Recortes literais da copy acima, para os blocos de rolagem da home (nada reescrito).
+export const RECORTES = {
+  heroLinhas: ['Odontologia digital', 'e cuidado em cada detalhe'],
+  heroApoio: 'Pioneiro em odontologia digital em Goiás',
+  manifesto:
+    'Sob a direção do Dr. Aldo Saltini (CRO-GO 6655), com mais de 20 anos de atuação, o Instituto é pioneiro em odontologia digital em Goiás e reúne recursos tecnológicos e conhecimento técnico para proporcionar uma experiência diferenciada aos pacientes.',
+  historia1: [
+    'O Grupo Salt une experiência, inovação e uma estrutura diferenciada para oferecer tratamentos odontológicos que valorizam estética, funcionalidade e naturalidade.',
+    HOME.intro[1],
+  ],
+  historia1Titulo: 'Experiência, inovação e uma estrutura diferenciada',
+  historia2Titulo: 'Tecnologia a serviço do seu sorriso',
+  historia3: [HOME.experiencia, 'Uma estrutura completa, com ambientes projetados para proporcionar conforto durante os atendimentos.'],
+  casosSelecionados: 'Facetas e lentes de contato dental, em casos selecionados, podem ser concluídas em um único dia.',
+  bannerTitulo: 'Conforto, confiança e atenção em cada detalhe',
+} as const;

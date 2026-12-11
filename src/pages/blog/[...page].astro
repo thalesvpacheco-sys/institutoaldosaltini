@@ -1,0 +1,48 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import CartaoPost from '../../components/CartaoPost.astro';
+import CtaFinal from '../../components/CtaFinal.astro';
+import { SITE } from '../../data/site';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const posts = (await getCollection('blog')).sort((a, b) => b.data.data.getTime() - a.data.data.getTime());
+  return paginate(posts, { pageSize: 12 });
+}) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+const n = page.currentPage;
+const trilha = [{ nome: 'Blog', href: '/blog/' }];
+const ld = [{ '@type': 'Blog', '@id': `${SITE.url}/blog/#blog`, url: `${SITE.url}/blog/`, name: 'Blog do Instituto Aldo Saltini', inLanguage: 'pt-BR', publisher: { '@id': `${SITE.url}/#instituto` } }];
+const links = Array.from({ length: page.lastPage }, (_, i) => ({ n: i + 1, href: i === 0 ? '/blog/' : `/blog/${i + 1}/` }));
+---
+<Base
+  title={n === 1 ? 'Blog | Instituto Aldo Saltini' : `Blog, página ${n} | Instituto Aldo Saltini`}
+  description="Artigos do Instituto Aldo Saltini sobre saúde bucal, ortodontia, lentes de contato dental, implantes, endodontia e outros tratamentos odontológicos."
+  trilha={trilha}
+  ld={n === 1 ? ld : []}
+>
+  {page.url.prev && <link slot="head" rel="prev" href={new URL(page.url.prev, SITE.url).href} />}
+  {page.url.next && <link slot="head" rel="next" href={new URL(page.url.next, SITE.url).href} />}
+
+  <PageHead trilha={trilha} rotulo="Blog" titulo="Blog do Instituto Aldo Saltini" lead="Artigos sobre saúde bucal e tratamentos odontológicos." />
+
+  <section class="g6 sec bl" aria-label="Artigos">
+    <div class="bl-g">
+      {page.data.map((p) => <CartaoPost post={p} />)}
+    </div>
+    {page.lastPage > 1 && (
+      <nav class="pg" aria-label="Paginação do blog">
+        {page.url.prev ? <a class="lk" href={page.url.prev} rel="prev">Anterior</a> : <span></span>}
+        <ol>
+          {links.map((l) => <li>{l.n === n ? <span aria-current="page">{l.n}</span> : <a href={l.href} aria-label={`Página ${l.n}`}>{l.n}</a>}</li>)}
+        </ol>
+        {page.url.next ? <a class="lk" href={page.url.next} rel="next">Próxima</a> : <span></span>}
+      </nav>
+    )}
+  </section>
+
+  <CtaFinal />
+</Base>

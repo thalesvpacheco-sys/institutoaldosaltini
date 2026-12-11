@@ -1,0 +1,20 @@
+---
+// Topo das páginas internas: trilha de navegação, rótulo, H1 (um por página) e texto de apoio.
+interface Props { trilha: { nome: string; href: string }[]; rotulo: string; titulo: string; lead?: string }
+const { trilha, rotulo, titulo, lead } = Astro.props;
+---
+<header class="g6 ph">
+  <div class="ph-in">
+    <nav class="bc" aria-label="Trilha de navegação">
+      <ol>
+        <li><a href="/">Início</a></li>
+        {trilha.map((t, i) => (
+          <li>{i < trilha.length - 1 ? <a href={t.href}>{t.nome}</a> : <span aria-current="page">{t.nome}</span>}</li>
+        ))}
+      </ol>
+    </nav>
+    <p class="k">{rotulo}</p>
+    <h1 class="d">{titulo}</h1>
+    {lead && <p class="p ph-lead">{lead}</p>}
+  </div>
+</header>

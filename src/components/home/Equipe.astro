@@ -1,69 +1,14 @@
 ---
-// Grupo Salt + equipe (vitrine "quem constrói"): cabeçalho em duas colunas e reel
-// arrastável de retratos, com setas e teclado.
 import Foto from '../Foto.astro';
-import Icone from '../Icone.astro';
-import { GRUPO } from '../../data/copy';
 import { EQUIPE } from '../../data/equipe';
-const pend = (t?: string) => !!t && t.startsWith('[');
+import { GRUPO } from '../../data/copy';
 ---
-<section class="eq escuro" id="equipe" aria-labelledby="eq-tit">
-  <div class="g">
-    <div class="eq-cab w-ampla">
-      <div>
-        <p class="rot">{GRUPO.rotulo}</p>
-        <h2 id="eq-tit" class="t-l">{GRUPO.titulo}</h2>
-      </div>
-      <div class="eq-dir">
-        <p class="lead">{GRUPO.texto[0]}</p>
-        <a class="lnk" href="/o-instituto-aldo-saltini/">Conheça a nossa história <Icone nome="seta" /></a>
-      </div>
-    </div>
-  </div>
-
-  <div class="reel" data-reel tabindex="0" role="region" aria-label="Equipe: role para os lados ou use as setas">
-    {EQUIPE.map((m) => (
-      <figure>
-        <Foto src={m.foto} alt={`Retrato de ${m.nome}`} sizes="(max-width: 640px) 70vw, 340px" widths={[340, 600]} posicao="50% 20%" />
-        <figcaption>
-          <b>{m.nome}</b>
-          <span><em class:list={{ pend: pend(m.funcao) }}>{m.funcao}</em>{m.registro && <> · <em class:list={{ pend: pend(m.registro) }}>{m.registro}</em></>}</span>
-        </figcaption>
-      </figure>
-    ))}
-  </div>
-
-  <div class="g">
-    <div class="reel-ctrl w-ampla">
-      <p>{GRUPO.equipeTitulo.replace(':', '')}. Arraste para ver todos.</p>
-      <div class="setas">
-        <button class="circ" type="button" data-reel-dir="-1" aria-label="Anterior"><Icone nome="setaE" tam={18} /></button>
-        <button class="circ" type="button" data-reel-dir="1" aria-label="Próximo"><Icone nome="seta" tam={18} /></button>
-      </div>
-    </div>
-  </div>
+<section class="g6 eq" aria-labelledby="e-tit">
+  <div class="eq-h"><p class="k">Equipe</p><h2 id="e-tit" class="d d-m">{GRUPO.equipeTitulo.replace(':', '')}</h2></div>
+  {EQUIPE.map((m) => (
+    <figure class="pf">
+      <div class="fr"><Foto src={m.foto} alt={m.nome} sizes="(max-width: 900px) 100vw, 30vw" widths={[480, 600]} /></div>
+      <figcaption><h3 class="d">{m.nome}</h3><p>{m.funcao} · {m.registro}</p></figcaption>
+    </figure>
+  ))}
 </section>
-
-<style>
-  .eq { padding-block: clamp(90px, 10vw, 160px) clamp(70px, 8vw, 120px); overflow: hidden; }
-  .eq-cab { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px 80px; align-items: end; }
-  .eq-cab > div:first-child { display: grid; gap: 18px; }
-  .eq-dir { display: grid; gap: 22px; justify-items: start; }
-  .reel { margin-top: clamp(56px, 6vw, 90px); display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--m); padding: 0 var(--m) 24px; scrollbar-width: none; cursor: grab; }
-  .reel::-webkit-scrollbar { display: none; }
-  .reel.arrasta { cursor: grabbing; scroll-snap-type: none; }
-  .reel figure { flex: 0 0 auto; width: clamp(240px, 24vw, 340px); aspect-ratio: 3 / 4.3; position: relative; overflow: hidden; scroll-snap-align: start; border-radius: var(--raio); background: var(--carvao-2); }
-  .reel :global(img) { width: 100%; height: 100%; object-fit: cover; pointer-events: none; user-select: none; transition: scale 1.4s var(--ease); }
-  .reel figure:hover :global(img) { scale: 1.04; }
-  .reel figcaption { position: absolute; inset: auto 0 0 0; padding: 70px 18px 16px; background: linear-gradient(transparent, rgba(28, 28, 28, 0.92)); display: grid; gap: 2px; }
-  .reel figcaption b { font: 400 19px/1.2 var(--f-titulo); }
-  .reel figcaption span { font-size: 13px; color: var(--claro-suave); }
-  .reel figcaption em { font-style: normal; }
-  .reel-ctrl { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
-  .reel-ctrl p { font-size: 14px; color: var(--claro-suave); }
-  .setas { display: flex; gap: 8px; }
-  .circ { width: 52px; height: 52px; border-radius: 50%; border: 1px solid rgba(250, 247, 242, 0.35); display: grid; place-items: center; transition: background 0.3s, color 0.3s; }
-  .circ:hover { background: var(--claro); color: var(--carvao); }
-  @media (max-width: 900px) { .eq-cab { grid-template-columns: minmax(0, 1fr); } }
-  @media (max-width: 640px) { .reel figure { width: 72vw; } }
-</style>

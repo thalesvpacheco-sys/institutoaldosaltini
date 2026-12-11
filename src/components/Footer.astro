@@ -1,95 +1,46 @@
 ---
-// Rodapé do protótipo canvas-footer: 4 colunas, brilho radial, linha legal.
-// Colunas adaptadas: chamada | navegação | unidades | redes.
 import Logo from './Logo.astro';
-import Icone from './Icone.astro';
 import { SITE, CONTATO, UNIDADES, NAV, whats } from '../data/site';
 const ano = new Date().getFullYear();
-const pend = (t: string) => t.startsWith('[');
+const h = CONTATO.horario;
 ---
-<footer class="rp escuro">
-  <div class="rp-brilho" aria-hidden="true"></div>
-  <div class="rp-in">
-    <div class="rp-cols">
-      <div class="rp-cham">
-        <Logo />
-        <p class="rp-tit">Agende sua avaliação.</p>
-        <p class="rp-txt">Fale com a nossa equipe pelo WhatsApp {CONTATO.whatsapp.exibicao}.</p>
-        <a class="btn btn-a" href={whats()} target="_blank" rel="noopener">Chamar no WhatsApp <Icone nome="seta" /></a>
-      </div>
-
-      <nav aria-label="Rodapé" id="navegacao-rodape">
-        <h2>Navegação</h2>
-        <ul>
-          <li><a href="/">Início</a></li>
-          {NAV.map((n) => <li><a href={n.href}>{n.rotulo}</a></li>)}
-          <li><a href="/politica-de-privacidade/">Política de privacidade</a></li>
-        </ul>
-      </nav>
-
-      <div>
-        <h2>Unidades</h2>
-        <ul class="rp-unid">
-          {UNIDADES.map((u) => (
-            <li>
-              <strong>{u.nome}</strong>
-              <span>{u.predio} · {u.endereco}</span>
-              <span>{u.cidade} · CEP {u.cep}</span>
-              <a href={u.mapa} target="_blank" rel="noopener">Como chegar <Icone nome="seta" tam={14} /></a>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <div>
-        <h2>Contato</h2>
-        <ul class="rp-cont">
-          {CONTATO.telefones.map((t) => <li><a href={`tel:${t.tel}`}>{t.exibicao}</a></li>)}
-          <li><a href={`mailto:${CONTATO.email}`} class="rp-mail">{CONTATO.email}</a></li>
-          <li><em class:list={{ pend: pend(CONTATO.horario) }}>{CONTATO.horario}</em></li>
-        </ul>
-        <div class="rp-redes">
-          <a href={CONTATO.redes.instagram} target="_blank" rel="noopener" aria-label="Instagram"><Icone nome="insta" tam={18} /></a>
-          <a href={CONTATO.redes.facebook} target="_blank" rel="noopener" aria-label="Facebook"><Icone nome="face" tam={18} /></a>
-          <a href={whats()} target="_blank" rel="noopener" aria-label="WhatsApp"><Icone nome="whats" tam={18} /></a>
-        </div>
-        <a class="rp-topo" href="#topo">Voltar ao topo <Icone nome="cima" tam={14} /></a>
-      </div>
+<footer class="ft">
+  <div class="g6">
+    <div class="ft-brand">
+      <a href="/" aria-label="Instituto Aldo Saltini, página inicial"><Logo id="lg2" /></a>
+      <p>Odontologia digital em Goiânia e Aparecida de Goiânia.</p>
+      <a class="bt cl" href={whats()} target="_blank" rel="noopener">Agende sua avaliação</a>
     </div>
-
-    <div class="rp-legal">
-      <span>© {ano} {SITE.nome}. Direção: {SITE.responsavel.nome}, {SITE.responsavel.titulo.toLowerCase()}, {SITE.responsavel.cro}.</span>
-      <span><em class="pend">[PENDENTE: responsável técnico]</em> · <em class="pend">{SITE.inscricaoClinica}</em> · <em class="pend">{SITE.cnpj}</em></span>
+    <nav class="ft-c1" aria-label="Rodapé">
+      <h2>Navegação</h2>
+      <ul>
+        {NAV.map((n) => <li><a href={n.href}>{n.rotulo}</a></li>)}
+      </ul>
+    </nav>
+    <div class="ft-c2">
+      {UNIDADES.map((u) => (
+        <div>
+          <h2>{u.nome.replace(' de Goiânia', '')}</h2>
+          <p>{u.predio}<br />{u.endereco}<br />{u.cidade.replace(', GO', '')} · {u.cep}</p>
+          <a class="lk" href={u.mapa} target="_blank" rel="noopener">Como chegar</a>
+        </div>
+      ))}
+    </div>
+    <div class="ft-ct">
+      <div>
+        <h2>WhatsApp e telefones</h2>
+        <p>
+          <a href={whats()} target="_blank" rel="noopener">WhatsApp {CONTATO.whatsapp.exibicao}</a><br />
+          {CONTATO.telefones.map((t, i) => <><a href={`tel:${t.tel}`}>{t.exibicao}</a>{i < CONTATO.telefones.length - 1 && <br />}</>)}
+        </p>
+      </div>
+      <div><h2>E-mail</h2><p><a href={`mailto:${CONTATO.email}`}>{CONTATO.email}</a></p></div>
+      <div><h2>Redes</h2><p><a href={CONTATO.redes.instagram} target="_blank" rel="noopener">Instagram @aldosaltini</a><br /><a href={CONTATO.redes.facebook} target="_blank" rel="noopener">Facebook</a></p></div>
+      <div><h2>Horário · {h.unidade}</h2><p>{h.texto}<br />{h.fechado}</p></div>
+    </div>
+    <div class="ft-b">
+      <span>© {ano} {SITE.nome} · Responsável: {SITE.responsavel.nome}, {SITE.responsavel.cro}</span>
     </div>
   </div>
+  <div class="ft-word" aria-hidden="true">Aldo Saltini</div>
 </footer>
-
-<style>
-  .rp { position: relative; overflow: hidden; padding: clamp(56px, 7vw, 96px) var(--m) 0; font-size: 15px; }
-  .rp-brilho { position: absolute; left: 8%; top: -40px; width: 520px; height: 420px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 151, 101, 0.14), rgba(255, 151, 101, 0)); pointer-events: none; }
-  .rp-in { position: relative; max-width: var(--w-ampla); margin-inline: auto; border-top: 1px solid var(--linha-e); padding-top: 50px; }
-  .rp-cols { display: grid; grid-template-columns: minmax(0, 1.3fr) repeat(3, minmax(0, 1fr)); gap: 48px; }
-  .rp h2 { font: 500 20px/1.3 var(--f-titulo); margin-bottom: 18px; }
-  .rp-tit { margin-top: 26px; font: 400 clamp(28px, 2.6vw, 36px)/1.08 var(--f-titulo); letter-spacing: -0.02em; }
-  .rp-txt { margin: 12px 0 22px; color: var(--claro-suave); max-width: 34ch; }
-  .rp ul { display: grid; gap: 4px; }
-  .rp li a { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; transition: color 0.25s; }
-  .rp li a:hover, .rp-topo:hover { color: var(--coral); }
-  .rp-unid { gap: 20px !important; }
-  .rp-unid li { display: grid; gap: 2px; color: var(--claro-suave); }
-  .rp-unid strong { color: var(--claro); font-weight: 700; }
-  .rp-unid a { color: var(--claro); font-weight: 700; }
-  .rp-mail { overflow-wrap: anywhere; }
-  .rp-cont em { color: var(--claro-suave); }
-  .rp-redes { display: flex; gap: 12px; margin-top: 18px; }
-  .rp-redes a { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(250, 247, 242, 0.25); display: grid; place-items: center; transition: background 0.3s, color 0.3s; }
-  .rp-redes a:hover { background: var(--claro); color: var(--carvao); }
-  .rp-topo { display: inline-flex; align-items: center; gap: 10px; margin-top: 20px; min-height: 44px; padding: 0 18px; border-radius: var(--raio-p); border: 1px solid rgba(250, 247, 242, 0.25); font-size: 13px; font-weight: 700; transition: color 0.25s; }
-  .rp-legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 28px; margin-top: 52px; padding: 26px 0 40px; border-top: 1px solid var(--linha-e); font-size: 13.5px; color: var(--claro-suave); }
-  @media (max-width: 1100px) { .rp-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 640px) {
-    .rp-cols { grid-template-columns: minmax(0, 1fr); gap: 40px; }
-    .rp li a { min-height: 44px; }
-    .rp-legal { flex-direction: column; }
-  }
-</style>

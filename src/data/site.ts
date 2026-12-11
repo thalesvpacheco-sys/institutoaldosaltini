@@ -1,6 +1,6 @@
 // Dados institucionais e de contato.
 // Fonte: site atual (institutoaldosaltini.com.br/contato/ e /o-instituto-aldo-saltini/), lido em 04/12/2026.
-// Tudo o que não foi confirmado fica marcado com [PENDENTE: ...].
+// O que o cliente ainda não confirmou fica FORA do site (lista no CLAUDE.md, "Pendências do cliente").
 
 export const SITE = {
   nome: 'Instituto Aldo Saltini',
@@ -12,9 +12,6 @@ export const SITE = {
     titulo: 'Cirurgião-dentista',
     cro: 'CRO-GO 6655',
   },
-  // Obrigatório na publicidade odontológica (inscrição da clínica e CNPJ).
-  inscricaoClinica: '[PENDENTE: inscrição da clínica no CRO-GO]',
-  cnpj: '[PENDENTE: razão social e CNPJ]',
 } as const;
 
 const WHATS_NUMERO = '5562982430770';
@@ -30,7 +27,9 @@ export const CONTATO = {
     { exibicao: '(62) 98334-1221', tel: '+5562983341221' },
   ],
   email: 'contato@institutoaldosaltini.com.br',
-  horario: '[PENDENTE: horário de atendimento]',
+  // Unidade Goiânia: ficha do Google (Ed. Santorini), informada pelo Thales em 10/12/2026.
+  // Aparecida de Goiânia: horário ainda não confirmado, por isso não aparece.
+  horario: { unidade: 'Goiânia', texto: 'Segunda a sexta, das 8h às 18h', fechado: 'Sábado e domingo: fechado' },
   redes: {
     instagram: 'https://www.instagram.com/aldosaltini/',
     facebook: 'https://www.facebook.com/institutoaldosaltini/',
@@ -62,7 +61,8 @@ export const whats = (msg = 'Olá! Gostaria de agendar uma avaliação.') =>
 
 export const NAV = [
   { rotulo: 'O Instituto', href: '/o-instituto-aldo-saltini/' },
-  { rotulo: 'Tratamentos', href: '/tratamentos/', mega: true },
+  { rotulo: 'Tratamentos', href: '/tratamentos/' },
   { rotulo: 'Co-working', href: '/coworking/' },
+  { rotulo: 'Blog', href: '/blog/' },
   { rotulo: 'Contato', href: '/contato/' },
 ] as const;

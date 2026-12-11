@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import CtaFinal from '../../components/CtaFinal.astro';
+import { TRATAMENTOS, RECORTES } from '../../data/copy';
+import { SITE, whats } from '../../data/site';
+
+const trilha = [{ nome: 'Tratamentos', href: '/tratamentos/' }];
+const ld = [{
+  '@type': 'CollectionPage',
+  '@id': `${SITE.url}/tratamentos/#pagina`,
+  url: `${SITE.url}/tratamentos/`,
+  name: 'Especialidades e tratamentos',
+  inLanguage: 'pt-BR',
+  isPartOf: { '@id': `${SITE.url}/#instituto` },
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: TRATAMENTOS.lista.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.nome, url: `${SITE.url}/tratamentos/#${t.id}` })),
+  },
+}];
+---
+<Base
+  title="Tratamentos odontológicos em Goiânia | Instituto Aldo Saltini"
+  description="Ortodontia, facetas, lentes de contato dental, implantes, reabilitação oral e mais, em Goiânia e Aparecida de Goiânia. Tratamentos definidos em avaliação individual."
+  trilha={trilha}
+  ld={ld}
+>
+  <PageHead trilha={trilha} rotulo="Tratamentos" titulo={TRATAMENTOS.titulo} lead={TRATAMENTOS.intro} />
+
+  <section class="g6 sec" aria-labelledby="lista-tit">
+    <div class="sec-t" style="grid-column:1/7;max-width:32ch"><h2 id="lista-tit" class="d d-m">{TRATAMENTOS.listaTitulo}</h2></div>
+    <ol class="tl">
+      {TRATAMENTOS.lista.map((t, i) => (
+        <li id={t.id} class="rv">
+          <span class="n">{String(i + 1).padStart(2, '0')}</span>
+          <h3 class="d">{t.nome}</h3>
+          <a class="lk" href={whats(`Olá! Gostaria de saber mais sobre ${t.nome.toLowerCase()}.`)} target="_blank" rel="noopener">Falar sobre este tratamento</a>
+        </li>
+      ))}
+    </ol>
+    <p class="nota">{RECORTES.casosSelecionados}</p>
+  </section>
+
+  <section class="g6 sec escuro" aria-labelledby="etapas-tit">
+    <div class="sec-t"><p class="k">Cuidado em cada etapa</p><h2 id="etapas-tit" class="d d-m">{TRATAMENTOS.etapasTitulo}</h2></div>
+    <ol class="et">
+      {TRATAMENTOS.etapas.map((e, i) => <li class="rv"><span class="n">{String(i + 1).padStart(2, '0')}</span><span>{e}</span></li>)}
+    </ol>
+  </section>
+
+  <CtaFinal titulo={TRATAMENTOS.cta} />
+</Base>

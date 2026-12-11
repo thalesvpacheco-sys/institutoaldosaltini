@@ -1,76 +1,18 @@
 ---
-// Contato meio a meio (vitrine "contato"). Sem servidor de formulário: o formulário
-// monta a mensagem e abre o WhatsApp. Sem JS, envia o texto direto pelo wa.me (GET).
-import Foto from '../Foto.astro';
-import Icone from '../Icone.astro';
-import { TRATAMENTOS, CONTATO_TEXTO } from '../../data/copy';
-import { CONTATO, UNIDADES } from '../../data/site';
+import { CONTATO, UNIDADES, whats } from '../../data/site';
 ---
-<section class="ct" id="contato" aria-labelledby="ct-tit">
-  <figure class="ct-fig">
-    <Foto src="banner-home.jpg" alt="Mulher sorrindo com a mão no rosto" sizes="(max-width: 1000px) 100vw, 50vw" widths={[480, 768, 1080, 1440]} posicao="60% 30%" />
-    <figcaption>Imagem ilustrativa</figcaption>
-  </figure>
-
-  <div class="ct-lado">
-    <h2 id="ct-tit" class="t-m">{TRATAMENTOS.cta}</h2>
-    <p class="lead">{CONTATO_TEXTO}</p>
-
-    <form class="form" action={`https://wa.me/${CONTATO.whatsapp.numero}`} method="get" target="_blank" data-form-whats>
-      <label class="campo"><input id="f-nome" autocomplete="name" placeholder=" " /><span>Seu nome</span></label>
-      <label class="campo sel">
-        <select id="f-int">
-          <option>Avaliação e tratamentos</option>
-          <option>Lentes de contato dental e facetas</option>
-          <option>Co-working</option>
-          <option>Outro assunto</option>
-        </select>
-        <span>Assunto</span>
-      </label>
-      <label class="campo"><textarea id="f-msg" name="text" rows="2" placeholder=" "></textarea><span>Mensagem (opcional)</span></label>
-      <button class="btn btn-e" type="submit">Enviar pelo WhatsApp <Icone nome="whats" /></button>
-      <p class="form-nota">Você será levado ao WhatsApp do Instituto com a mensagem pronta. Nada é guardado neste site.</p>
-    </form>
-
-    <div class="ct-canais">
-      <div><small>WhatsApp</small><a href={`https://wa.me/${CONTATO.whatsapp.numero}`} target="_blank" rel="noopener">{CONTATO.whatsapp.exibicao}</a></div>
-      <div><small>Telefones</small>{CONTATO.telefones.slice(0, 2).map((t) => <a href={`tel:${t.tel}`}>{t.exibicao}</a>)}</div>
-      <div><small>E-mail</small><a href={`mailto:${CONTATO.email}`} class="ct-mail">{CONTATO.email}</a></div>
-      {UNIDADES.map((u) => (
-        <div><small>{u.nome}</small><span>{u.predio}, {u.endereco}</span><a class="ct-mapa" href={u.mapa} target="_blank" rel="noopener"><Icone nome="pin" tam={14} /> Como chegar</a></div>
-      ))}
-    </div>
+<section id="contato" class="g6 ct" aria-labelledby="ct-tit">
+  <div class="ct-t col-a"><p class="k">Contato</p><h2 id="ct-tit" class="d d-m">Entre em contato para conhecer os nossos serviços</h2></div>
+  {UNIDADES.map((u) => (
+    <address>
+      <b>{u.nome}</b>
+      <p>{u.predio}<br />{u.endereco}<br />{u.cidade} · {u.cep}</p>
+      <a class="lk" href={u.mapa} target="_blank" rel="noopener" style="justify-self:start">Como chegar</a>
+    </address>
+  ))}
+  <div class="ct-f">
+    <p>WhatsApp <a href={whats()} target="_blank" rel="noopener">{CONTATO.whatsapp.exibicao}</a> &nbsp;·&nbsp; <a href={`mailto:${CONTATO.email}`}>{CONTATO.email}</a></p>
+    <a class="lk" href="/contato/">Horário, telefones e mapas</a>
+    <a class="bt" href={whats()} target="_blank" rel="noopener">Agende sua avaliação</a>
   </div>
 </section>
-
-<style>
-  .ct { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--papel); }
-  .ct-fig { position: relative; min-height: 680px; overflow: hidden; }
-  .ct-fig :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .ct-fig figcaption { position: absolute; left: 14px; bottom: 14px; padding: 4px 10px; border-radius: var(--raio-p); background: rgba(28, 28, 28, 0.7); color: var(--claro); font-size: 12px; }
-  .ct-lado { padding: clamp(56px, 6vw, 110px) var(--m) clamp(56px, 6vw, 110px) clamp(32px, 5vw, 90px); display: grid; gap: 20px; align-content: center; max-width: 760px; }
-  .form { display: grid; gap: 10px; margin-top: 6px; }
-  .campo { position: relative; display: block; }
-  .campo input, .campo select, .campo textarea { font: 400 16px/1.4 var(--f-texto); width: 100%; min-height: 58px; padding: 24px 0 8px; border: 0; border-bottom: 1px solid rgba(28, 28, 28, 0.3); background: transparent; color: var(--tinta); border-radius: 0; resize: vertical; transition: border-color 0.3s; }
-  .campo select { appearance: none; cursor: pointer; background-image: linear-gradient(45deg, transparent 50%, var(--tinta) 50%), linear-gradient(-45deg, transparent 50%, var(--tinta) 50%); background-position: calc(100% - 10px) 32px, calc(100% - 5px) 32px; background-size: 5px 5px; background-repeat: no-repeat; }
-  .campo span { position: absolute; left: 0; top: 20px; font-size: 16px; color: var(--suave); pointer-events: none; transition: top 0.3s var(--ease), font-size 0.3s, color 0.3s; }
-  .campo input:focus, .campo select:focus, .campo textarea:focus { outline: none; border-color: var(--tinta); }
-  .campo :is(input, textarea):focus + span, .campo :is(input, textarea):not(:placeholder-shown) + span, .campo.sel span { top: 2px; font-size: 12px; font-weight: 700; color: var(--cobre); }
-  .campo::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--grad); scale: 0 1; transform-origin: left; transition: scale 0.5s var(--ease); }
-  .campo:focus-within::after { scale: 1 1; }
-  .form .btn { margin-top: 12px; justify-self: start; }
-  .form-nota { font-size: 13.5px; color: var(--suave); }
-  .ct-canais { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 32px; margin-top: 18px; padding-top: 26px; border-top: 1px solid var(--linha); font-size: 15px; }
-  .ct-canais div { display: grid; gap: 2px; align-content: start; }
-  .ct-canais small { font-size: 12.5px; font-weight: 700; color: var(--cobre); }
-  .ct-canais a { font-weight: 700; justify-self: start; min-height: 28px; display: inline-flex; align-items: center; gap: 6px; }
-  .ct-canais a:hover { color: var(--cobre); }
-  .ct-canais span { color: var(--suave); }
-  .ct-mail { overflow-wrap: anywhere; }
-  @media (max-width: 1000px) {
-    .ct { grid-template-columns: minmax(0, 1fr); }
-    .ct-fig { min-height: 380px; }
-    .ct-lado { padding-inline: var(--m); max-width: none; }
-  }
-  @media (max-width: 520px) { .ct-canais { grid-template-columns: minmax(0, 1fr); } .form .btn { width: 100%; } }
-</style>

@@ -1,20 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
-import Icone from '../components/Icone.astro';
 import { whats } from '../data/site';
 ---
-<Base title="Página não encontrada | Instituto Aldo Saltini" description="A página que você procurou não existe ou mudou de endereço." headerSolido semIndex>
+<Base title="Página não encontrada | Instituto Aldo Saltini" description="A página que você procurou não existe ou mudou de endereço." semIndex>
   <section class="nf">
-    <h1 class="t-l">Esta página <strong>não foi encontrada</strong></h1>
-    <p class="lead">O endereço pode ter mudado com o novo site. Volte ao início ou fale com a nossa equipe.</p>
-    <div class="nf-acoes">
-      <a class="btn btn-e" href="/">Ir para o início <Icone nome="seta" /></a>
-      <a class="btn btn-le" href={whats()} target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    <p class="k">Erro 404</p>
+    <h1 class="d">Esta página não foi encontrada</h1>
+    <p class="p">O endereço pode ter mudado com o novo site. Volte ao início ou fale com a nossa equipe.</p>
+    <div>
+      <a class="bt" href="/">Ir para o início</a>
+      <a class="bt" href={whats()} target="_blank" rel="noopener">Chamar no WhatsApp</a>
     </div>
   </section>
 </Base>
-
-<style>
-  .nf { min-height: 80vh; display: grid; align-content: center; justify-items: start; gap: 22px; padding: 140px var(--m) 80px; max-width: var(--w-casca); margin-inline: auto; }
-  .nf-acoes { display: flex; flex-wrap: wrap; gap: 12px; }
-</style>

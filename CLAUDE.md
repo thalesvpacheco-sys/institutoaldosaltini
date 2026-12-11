@@ -5,9 +5,9 @@ Briefing completo: `PROMPT.md`. Copy do cliente: `docs/copy-novo-site.docx` (tra
 
 ## Stack
 - Astro 7 + TypeScript, saída 100% estática (`build.format: 'directory'`, `trailingSlash: 'always'`) para a Hostinger (LiteSpeed, lê `.htaccess`).
-- CSS puro com variáveis (`src/styles/tokens.css`). Sem framework de CSS.
-- Animações em JS puro (`src/scripts/animacoes.ts`). GSAP não entrou porque os protótipos não pedem.
-- Fontes auto-hospedadas via @fontsource (Jost títulos, Lato texto). Nada de Google Fonts (LGPD e velocidade).
+- CSS puro com variáveis (`src/styles/site.css`, tudo num arquivo). Sem framework de CSS.
+- Movimento: GSAP + ScrollTrigger + Lenis, pelo npm (nada de CDN). `src/scripts/base.ts` (menu e cabeçalho, sempre) só baixa `movimento.ts` no desktop sem "reduzir movimento". No celular não há GSAP: o CSS entrega o estado final.
+- Fonte única: Manrope (variável, @fontsource-variable). Nada de Google Fonts (LGPD e velocidade).
 - Imagens em `src/assets/imagens`, sempre pelo componente `Foto.astro` (AVIF + WebP + tamanhos responsivos, lazy abaixo da dobra).
 
 ## Comandos
@@ -22,13 +22,16 @@ Briefing completo: `PROMPT.md`. Copy do cliente: `docs/copy-novo-site.docx` (tra
 - `public/.htaccess`: 404, HTTPS sem www, bloqueio da pasta `.git`, cache. Os 301 do site antigo entram nele antes do lançamento.
 
 ## Estrutura
-- `src/data/`: textos e contatos fora dos componentes (`site.ts`, `copy.ts`, `equipe.ts`).
-- `src/components/`: Header (pílula + mega menu de Tratamentos + cartão no celular), Footer, Logo, Foto, Icone; `home/` com as seções.
+- Páginas: `/` (home), `/tratamentos/`, `/o-instituto-aldo-saltini/`, `/coworking/`, `/contato/`, `/blog/` (paginado, 12 por página) e `404`. Cada uma em `src/pages/<nome>/index.astro`, com title, description, trilha (BreadcrumbList) e JSON-LD próprios via `Base.astro` (props `trilha` e `ld`). A home linka para todas; o menu e o rodapé também.
+- **Blog**: 54 artigos migrados do WordPress (API JSON, 10/12/2026) para `src/content/blog/<slug>.md` (coleção em `src/content.config.ts`); imagens de destaque em `src/assets/blog/`. O nome do arquivo é a URL (`/<slug>/`, igual à do site antigo, por isso a rota `src/pages/[slug].astro`). Novo artigo = novo .md com titulo, descricao, data, atualizado, categorias e imagem. Textos migrados sem reescrita, só sem o rodapé padrão de redes; links de WhatsApp trocados pelo número oficial; o depoimento de paciente do artigo de turismo odontológico foi retirado. Trechos a revisar: `docs/revisao-blog.md` (fora do git).
+- Topo das internas: `PageHead.astro` (trilha visível + rótulo + H1 + lead). Fecho: `CtaFinal.astro`.
+- `src/data/`: textos e contatos fora dos componentes (`site.ts`, `copy.ts` com os recortes da home em `RECORTES`, `equipe.ts`).
+- `src/components/`: Header, Footer, Logo, Foto; `home/` com Hero, Manifesto, Historia, Tratamentos, Equipe, Coworking, Banner, Contato.
 - `src/layouts/Base.astro`: SEO (title, description, canonical, Open Graph, JSON-LD Dentist com as 2 unidades).
 
 ## Regras
 - **Referências** (`referencias/`) são de outro cliente: reaproveitar só estrutura, layout, comportamento e animações. Nada de nome, logo, cores, textos ou imagens deles. A pasta está no `.gitignore` e nunca vai para o ar.
-- **Não inventar** textos, números, depoimentos, credenciais ou promessas. O que faltar vira `[PENDENTE: ...]` (classe `.pend`).
+- **Não inventar** textos, números, depoimentos, credenciais ou promessas. O que faltar **não aparece no site** (nada de `[PENDENTE]` na tela); a lista fica em "Pendências do cliente", abaixo.
 - Publicidade odontológica (Código de Ética do CFO): nome e CRO visíveis; sem promessa de resultado. "Em um único dia" sempre com "em casos selecionados".
 - O gráfico 92%/97%/85% do site antigo não tem fonte e não entra.
 - Não copiar PHP, plugins nem scripts do WordPress antigo. Só textos e imagens conferidos.
@@ -38,17 +41,26 @@ Briefing completo: `PROMPT.md`. Copy do cliente: `docs/copy-novo-site.docx` (tra
 - Commits: só quando o Thales pedir.
 
 ## Decisões tomadas (dez/2026)
-- Nome da marca: **Instituto Aldo Saltini** (domínio e site atual). A copy fala "Grupo Salt" e "Co-Working Salt": mantida como escrita, confirmar com o cliente.
-- Logo provisório: monograma "AS" do favicon redesenhado em SVG + nome em Jost (`Logo.astro`). Trocar quando vier o vetor.
-- Paleta do favicon: degradê #EBBD3E → #FF9765, grafite #5D5D5D, carvão #1C1C1C, papel #FAF7F2. O coral nunca é texto em fundo claro (2,1:1); para isso, cobre #9A4519.
-- Header: pílula flutuante do protótipo canvas (vidro sobre o hero, sólida ao rolar). Mega menu virou "Tratamentos".
-- Rodapé: 4 colunas do canvas (chamada, navegação, unidades, contato).
-- Hero "Pórtico" (foto cheia + Ken Burns). Sistema de larguras e grade de 12 colunas da vitrine.
-- Formulário de contato monta a mensagem e abre o WhatsApp (sem servidor, nada é guardado).
-- URLs: manter `/contato/` e `/o-instituto-aldo-saltini/` do site antigo; novas `/tratamentos/` e `/coworking/`. Medicina, nutrição e estética ficam fora até haver copy (301).
+- Nome da marca: **Instituto Aldo Saltini**. A copy fala "Grupo Salt" e "Co-Working Salt": mantida como escrita, confirmar com o cliente.
+- Logo provisório: monograma "AS" do favicon em SVG + nome (`Logo.astro`). Trocar quando vier o vetor.
+- Direção visual (revisão do Nalbert, 10/12): alto padrão, cantos retos, grade de 6 colunas, respiro de 128–160 px, nada colado nas bordas, Manrope Light. Paleta: papel #FAF7F2, areia #F0EAE0, carvão #1C1C1C, grafite #5D5D5D, cobre #9A4519 (rótulos em fundo claro), ouro #EBBD3E (só em fundo escuro).
+- Páginas internas: só usam texto do cliente (`copy.ts`). Não existem páginas por tratamento porque não há copy (ver "Pendências"). Revelação ao rolar em CSS puro (`.rv`, scroll-driven animations).
+- Home: cabeçalho que entra animado e estreita ao rolar; hero tipográfico com faixa panorâmica que abre ao rolar (pin); manifesto com palavras que acendem; números; história em 3 passos com foto fixa que troca; tratamentos numerados (cada linha abre o WhatsApp com a mensagem pronta); equipe; co-working; banner de respiro; contato; rodapé.
+- Formulário: não há. Todos os CTAs abrem o WhatsApp (sem servidor, nada é guardado, sem cookies nem analytics por enquanto).
+- Horário: seg a sex 8h–18h, sáb e dom fechado, só da unidade Goiânia (ficha do Google, Ed. Santorini, passada pelo Thales em 10/12). Aparecida: não informado, não aparece.
+- Equipe no ar: só Dr. Aldo, Dra. Camilla e Dra. Kallita (nome + função + CRO). Raquel Fróes, Vitória (CRN) e Adriana ficam fora até haver dados.
+- 301 (em `public/.htaccess`): /contato/ e /o-instituto-aldo-saltini/ mantêm o endereço; /odontologia/ e /servicos-odontologicos-goiania/ → /tratamentos/; medicina, estética e loja → home; /category/* e /blog/page/* → /blog/. Os artigos do blog mantêm o endereço.
+
+## Pendências do cliente (fora do site até chegarem)
+- **Obrigatórios na publicidade odontológica (CFO)**: inscrição da clínica no CRO-GO, responsável técnico e CNPJ/razão social. O rodapé hoje mostra só "Responsável: Dr. Aldo Saltini, CRO-GO 6655".
+- Política de privacidade (sem link no rodapé; o site não coleta dados nem usa cookies).
+- Horário de Aparecida; função e registro de Raquel Fróes; CRN da Vitória; dados da Adriana.
+- Fotos do co-working; logo em vetor; fotos da equipe em maior resolução (as atuais têm 600×900).
+- **Revisão do blog pelo Dr. Aldo** antes do lançamento (promessas, "avaliações gratuitas", percentuais, celebridade, serviços de estética que o site novo não oferece): ver `docs/revisao-blog.md`.
+- Páginas por tratamento: ainda sem copy própria.
+- Onde fica o Co-Working Salt (a copy não diz a unidade): a página /coworking/ não cita cidade.
 
 ## Dados do cliente (site atual, lido em 04/12/2026)
 - WhatsApp (62) 98243-0770 · Tel. (62) 3097-4440 / 3097-4441 / 98334-1221 · contato@institutoaldosaltini.com.br
 - Goiânia: Ed. Santorini, Av. T-13, 711, St. Bueno, 74230-050 · Aparecida: Ed. Manhattan, Av. Rio Verde, s/n, Qd. 3B, S. 36, Cidade Empresarial, 74934-620
 - Instagram @aldosaltini · Facebook /institutoaldosaltini
-- Pendentes: horário, responsável técnico, inscrição da clínica no CRO-GO, CNPJ, função/registro de Raquel Fróes, CRN da Vitória, fotos do co-working, logo em vetor, política de privacidade.

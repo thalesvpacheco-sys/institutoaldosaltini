@@ -1,0 +1,97 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, render } from 'astro:content';
+import { getImage, Picture } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import CartaoPost from '../components/CartaoPost.astro';
+import CtaFinal from '../components/CtaFinal.astro';
+import { SITE } from '../data/site';
+
+// Cada artigo do blog antigo mantém o endereço do WordPress: /<nome-do-arquivo>/
+export const getStaticPaths = (async () => {
+  const posts = await getCollection('blog');
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}) satisfies GetStaticPaths;
+
+const { post } = Astro.props;
+const d = post.data;
+const { Content } = await render(post);
+const fmt = (x: Date) => x.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const iso = (x: Date) => x.toISOString().slice(0, 10);
+const palavras = (post.body ?? '').split(/\s+/).length;
+const minutos = Math.max(1, Math.round(palavras / 200));
+
+const og = d.imagem ? await getImage({ src: d.imagem, width: 1200, height: 630, fit: 'cover', format: 'jpg' }) : undefined;
+
+const todos = (await getCollection('blog')).filter((p) => p.id !== post.id);
+const afins = todos
+  .map((p) => ({ p, pontos: p.data.categorias.filter((c) => d.categorias.includes(c)).length }))
+  .sort((a, b) => b.pontos - a.pontos || b.p.data.data.getTime() - a.p.data.data.getTime())
+  .slice(0, 3)
+  .map((x) => x.p);
+
+const trilha = [{ nome: 'Blog', href: '/blog/' }, { nome: d.titulo, href: `/${post.id}/` }];
+const url = `${SITE.url}/${post.id}/`;
+const ld = [{
+  '@type': 'BlogPosting',
+  '@id': `${url}#artigo`,
+  mainEntityOfPage: url,
+  headline: d.titulo.slice(0, 110),
+  description: d.descricao,
+  datePublished: iso(d.data),
+  dateModified: iso(d.atualizado),
+  inLanguage: 'pt-BR',
+  ...(og ? { image: new URL(og.src, SITE.url).href } : {}),
+  author: { '@id': `${SITE.url}/#instituto` },
+  publisher: { '@id': `${SITE.url}/#instituto` },
+}];
+---
+<Base
+  title={`${d.titulo} | Instituto Aldo Saltini`}
+  description={d.descricao}
+  trilha={trilha}
+  ld={ld}
+  tipo="article"
+  imagem={og?.src}
+>
+  <header class="g6 ph pt">
+    <div class="ph-in">
+      <nav class="bc" aria-label="Trilha de navegação">
+        <ol>
+          <li><a href="/">Início</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><span aria-current="page">Artigo</span></li>
+        </ol>
+      </nav>
+      <p class="k">{d.categorias.join(' · ') || 'Artigo'}</p>
+      <h1 class="d">{d.titulo}</h1>
+      <p class="pt-m">
+        <time datetime={iso(d.data)}>{fmt(d.data)}</time>
+        {iso(d.atualizado) !== iso(d.data) && <> · Atualizado em <time datetime={iso(d.atualizado)}>{fmt(d.atualizado)}</time></>}
+        {' '}· {minutos} min de leitura
+      </p>
+    </div>
+  </header>
+
+  {d.imagem && (
+    <div class="g6 pt-img">
+      <div class="fr">
+        <Picture src={d.imagem} alt="" widths={[768, 1200, 1600]} sizes="(max-width: 900px) 100vw, 1200px" formats={['avif', 'webp']} fallbackFormat="jpg" loading="eager" fetchpriority="high" />
+      </div>
+    </div>
+  )}
+
+  <article class="g6 pt-c">
+    <div class="prose"><Content /></div>
+  </article>
+
+  <section class="g6 sec-e rel" aria-labelledby="rel-tit">
+    <div class="sec-t" style="grid-column:1/7"><p class="k">Blog</p><h2 id="rel-tit" class="d d-m">Continue lendo</h2></div>
+    <div class="bl-g" style="grid-column:1/7">
+      {afins.map((p) => <CartaoPost post={p} />)}
+    </div>
+    <a class="lk" href="/blog/" style="justify-self:start;grid-column:1/7">Ver todos os artigos</a>
+  </section>
+
+  <CtaFinal />
+</Base>

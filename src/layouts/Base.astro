@@ -1,5 +1,5 @@
 ---
-import '../styles/global.css';
+import '../styles/site.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE, CONTATO, UNIDADES } from '../data/site';
@@ -7,12 +7,18 @@ import { SITE, CONTATO, UNIDADES } from '../data/site';
 interface Props {
   title: string;
   description: string;
-  headerSolido?: boolean;
   semIndex?: boolean;
+  /** Imagem de compartilhamento (caminho a partir da raiz). Padrão: /og.jpg */
+  imagem?: string;
+  tipo?: "website" | "article";
+  /** Trilha de navegação (a home não tem). Gera o BreadcrumbList. */
+  trilha?: { nome: string; href: string }[];
+  /** Nós extras do JSON-LD da página. */
+  ld?: Record<string, unknown>[];
 }
-const { title, description, headerSolido = false, semIndex = false } = Astro.props;
+const { title, description, semIndex = false, trilha = [], ld = [], imagem = "/og.jpg", tipo = "website" } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
-const og = new URL('/og.jpg', SITE.url).href;
+const og = new URL(imagem, SITE.url).href;
 
 // Dados estruturados: Dentist com as duas unidades (endereços do site atual).
 const jsonld = {
@@ -39,6 +45,13 @@ const jsonld = {
       })),
     },
     { '@type': 'WebSite', url: `${SITE.url}/`, name: SITE.nome, inLanguage: 'pt-BR', publisher: { '@id': `${SITE.url}/#instituto` } },
+    ...(trilha.length
+      ? [{
+          '@type': 'BreadcrumbList',
+          itemListElement: [{ nome: 'Início', href: '/' }, ...trilha].map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.nome, item: new URL(t.href, SITE.url).href })),
+        }]
+      : []),
+    ...ld,
   ],
 };
 ---
@@ -51,32 +64,42 @@ const jsonld = {
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {semIndex && <meta name="robots" content="noindex" />}
-    <meta name="theme-color" content="#1c1c1c" />
+    <meta name="theme-color" content="#faf7f2" />
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="icon" href="/favicon.png" sizes="512x512" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
 
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={tipo} />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:site_name" content={SITE.nome} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={og} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    {imagem === "/og.jpg" && <meta property="og:image:width" content="1200" />}
+    {imagem === "/og.jpg" && <meta property="og:image:height" content="630" />}
     <meta name="twitter:card" content="summary_large_image" />
 
-    <script is:inline>document.documentElement.classList.add('js')</script>
+    <script is:inline>
+      // Entrada animada só no desktop; se o script de movimento não carregar em 3 s, a página se mostra sem ela.
+      if (location.pathname === '/' && matchMedia('(min-width: 901px) and (prefers-reduced-motion: no-preference)').matches) {
+        document.documentElement.classList.add('mv');
+        setTimeout(function () { document.documentElement.classList.remove('mv'); }, 3000);
+      }
+    </script>
+    <slot name="head" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
   </head>
   <body id="topo">
-    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-    <Header solido={headerSolido} />
+    <a class="sr" href="#conteudo">Pular para o conteúdo</a>
+    <Header />
     <main id="conteudo" tabindex="-1">
       <slot />
     </main>
     <Footer />
+    <script>
+      import '../scripts/base.ts';
+    </script>
   </body>
 </html>

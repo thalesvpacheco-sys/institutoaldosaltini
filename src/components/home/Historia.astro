@@ -1,0 +1,35 @@
+---
+import Foto from '../Foto.astro';
+import { HOME, RECORTES } from '../../data/copy';
+import { whats } from '../../data/site';
+const itens = HOME.encontra.slice(0, 4);
+---
+<section id="o-instituto" class="g6 story" aria-label="O Instituto">
+  <div class="story-img" aria-hidden="true">
+    <div class="fr"><Foto src="sobre2.jpg" alt="" sizes="(max-width: 900px) 100vw, 50vw" widths={[768, 1080, 1440]} posicao="55% 50%" /></div>
+    <div class="fr"><Foto src="equipe-scanner.jpg" alt="" sizes="(max-width: 900px) 100vw, 50vw" widths={[768, 1080, 1440]} posicao="50% 35%" /></div>
+    <div class="fr"><Foto src="banner-instituto-1.jpg" alt="" sizes="(max-width: 900px) 100vw, 50vw" widths={[768, 1080, 1440]} posicao="82% 60%" /></div>
+    <span class="cnt" id="cnt">01 / 03</span>
+  </div>
+  <div class="steps">
+    <article class="step on" data-i="0">
+      <p class="k">O Instituto</p>
+      <h2 class="d">{RECORTES.historia1Titulo}</h2>
+      {RECORTES.historia1.map((t) => <p class="p">{t}</p>)}
+      <a class="lk" href="/o-instituto-aldo-saltini/">Conheça o Instituto</a>
+    </article>
+    <article class="step" data-i="1">
+      <p class="k">{HOME.encontraTitulo.replace('?', '')}</p>
+      <h2 class="d">{RECORTES.historia2Titulo}</h2>
+      <dl>
+        {itens.map((i) => <div><dt>{i.titulo}</dt><dd>{i.texto.charAt(0).toUpperCase() + i.texto.slice(1)}</dd></div>)}
+      </dl>
+    </article>
+    <article class="step" data-i="2">
+      <p class="k">Experiência</p>
+      <h2 class="d">{HOME.experienciaTitulo}</h2>
+      {RECORTES.historia3.map((t) => <p class="p">{t}</p>)}
+      <a class="lk" href={whats()} target="_blank" rel="noopener">Agende sua avaliação</a>
+    </article>
+  </div>
+</section>

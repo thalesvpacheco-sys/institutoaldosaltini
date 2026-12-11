@@ -1,0 +1,44 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import CtaFinal from '../../components/CtaFinal.astro';
+import { COWORKING } from '../../data/copy';
+import { SITE } from '../../data/site';
+
+const trilha = [{ nome: 'Co-working', href: '/coworking/' }];
+const ld = [{
+  '@type': 'WebPage',
+  '@id': `${SITE.url}/coworking/#pagina`,
+  url: `${SITE.url}/coworking/`,
+  name: 'Co-Working Salt',
+  inLanguage: 'pt-BR',
+  isPartOf: { '@id': `${SITE.url}/#instituto` },
+}];
+---
+<Base
+  title="Co-Working Salt | Aluguel de espaço por dia, semana ou mês"
+  description="Alugue um ambiente profissional por dia, semana ou mês no Co-Working Salt, com laboratório e recursos tecnológicos, sem montar uma clínica própria."
+  trilha={trilha}
+  ld={ld}
+>
+  <PageHead trilha={trilha} rotulo={COWORKING.rotulo} titulo={COWORKING.titulo} lead={COWORKING.texto[0]} />
+
+  <section class="g6 sec" aria-label="Como funciona">
+    <div class="sec-t"><p class="k">Co-Working Salt</p></div>
+    <div class="sec-c rv"><p class="p">{COWORKING.texto[1]}</p></div>
+  </section>
+
+  <section class="g6 sec-e" aria-labelledby="mod-tit">
+    <div class="sec-t" style="grid-column:1/7"><h2 id="mod-tit" class="d d-m">{COWORKING.modalidadesTitulo}</h2></div>
+    <div class="fl">
+      {COWORKING.modalidades.map((m) => <div class="rv"><h3 class="d">{m.nome}</h3><p>{m.texto}</p></div>)}
+    </div>
+  </section>
+
+  <section class="g6 sec escuro" aria-labelledby="est-tit">
+    <div class="sec-t"><p class="k">Estrutura</p><h2 id="est-tit" class="d d-m">{COWORKING.estruturaTitulo}</h2></div>
+    <div class="sec-c"><p class="p rv">{COWORKING.estrutura}</p></div>
+  </section>
+
+  <CtaFinal titulo={COWORKING.conversaTitulo} texto={COWORKING.conversa} botao={COWORKING.cta} msg="Olá! Tenho interesse em alugar um espaço no Co-Working Salt." />
+</Base>

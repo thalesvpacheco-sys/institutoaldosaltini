@@ -1,0 +1,11 @@
+---
+import { CONTATO, whats } from '../data/site';
+interface Props { titulo?: string; texto?: string; botao?: string; msg?: string }
+const { titulo = 'Agende sua avaliação', texto = `Fale com a nossa equipe pelo WhatsApp ${CONTATO.whatsapp.exibicao}.`, botao = 'Chamar no WhatsApp', msg } = Astro.props;
+---
+<section class="cta-f escuro" aria-labelledby="cta-tit">
+  <div class="g6">
+    <div class="cta-t"><p class="k">Contato</p><h2 id="cta-tit" class="d d-m">{titulo}</h2></div>
+    <div class="cta-d"><p class="p">{texto}</p><a class="bt cl" href={whats(msg)} target="_blank" rel="noopener">{botao}</a></div>
+  </div>
+</section>

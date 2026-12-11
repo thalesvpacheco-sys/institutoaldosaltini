@@ -1,0 +1,13 @@
+---
+import { RECORTES, TRATAMENTOS } from '../../data/copy';
+import { UNIDADES } from '../../data/site';
+---
+<section class="g6 man" aria-label="Apresentação">
+  <p id="man">{RECORTES.manifesto}</p>
+</section>
+
+<section class="g6 nums" aria-label="O Instituto em números">
+  <div><b><span data-n="20" data-pre="+">+20</span></b><span>anos de atuação do Dr. Aldo Saltini</span></div>
+  <div><b><span data-n={TRATAMENTOS.lista.length}>{TRATAMENTOS.lista.length}</span></b><span>especialidades e tratamentos odontológicos</span></div>
+  <div><b><span data-n={UNIDADES.length}>{UNIDADES.length}</span></b><span>unidades: Goiânia e Aparecida de Goiânia</span></div>
+</section>

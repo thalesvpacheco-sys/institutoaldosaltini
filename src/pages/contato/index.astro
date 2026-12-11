@@ -1,0 +1,84 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import { CONTATO_TEXTO } from '../../data/copy';
+import { SITE, CONTATO, UNIDADES, whats } from '../../data/site';
+
+const trilha = [{ nome: 'Contato', href: '/contato/' }];
+const h = CONTATO.horario;
+const ids = ['goiania', 'aparecida'];
+const ld = [
+  {
+    '@type': 'ContactPage',
+    '@id': `${SITE.url}/contato/#pagina`,
+    url: `${SITE.url}/contato/`,
+    name: 'Contato',
+    inLanguage: 'pt-BR',
+    about: { '@id': `${SITE.url}/#instituto` },
+  },
+  ...UNIDADES.map((u, i) => ({
+    '@type': 'Dentist',
+    '@id': `${SITE.url}/#${ids[i]}`,
+    name: `${SITE.nome} · ${u.nome}`,
+    url: `${SITE.url}/contato/`,
+    image: `${SITE.url}/og.jpg`,
+    email: CONTATO.email,
+    hasMap: u.mapa,
+    parentOrganization: { '@id': `${SITE.url}/#instituto` },
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: `${u.predio}, ${u.endereco}`,
+      addressLocality: u.cidade.replace(', GO', ''),
+      addressRegion: 'GO',
+      postalCode: u.cep,
+      addressCountry: 'BR',
+    },
+    ...(u.nome === h.unidade
+      ? { openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '18:00' }] }
+      : {}),
+  })),
+];
+---
+<Base
+  title="Contato e endereços | Instituto Aldo Saltini"
+  description="Endereços, telefones, WhatsApp e e-mail do Instituto Aldo Saltini: unidades em Goiânia (Setor Bueno) e Aparecida de Goiânia (Cidade Empresarial)."
+  trilha={trilha}
+  ld={ld}
+>
+  <PageHead trilha={trilha} rotulo="Contato" titulo="Entre em contato com o Instituto Aldo Saltini" lead={CONTATO_TEXTO} />
+
+  <section class="g6 sec" aria-labelledby="un-tit">
+    <h2 id="un-tit" class="sr">Unidades</h2>
+    {UNIDADES.map((u) => (
+      <address class="un rv">
+        <h2 class="d">{u.nome}</h2>
+        <p>{u.predio}<br />{u.endereco}<br />{u.cidade} · CEP {u.cep}</p>
+        {u.nome === h.unidade && (
+          <dl><dt>Horário</dt><dd>{h.texto}</dd><dd>{h.fechado}</dd></dl>
+        )}
+        <a class="lk" href={u.mapa} target="_blank" rel="noopener">Como chegar</a>
+      </address>
+    ))}
+  </section>
+
+  <section class="g6 sec-e" aria-labelledby="canais-tit">
+    <h2 id="canais-tit" class="sr">Canais de atendimento</h2>
+    <div class="cn rv">
+      <h2>WhatsApp</h2>
+      <p><a href={whats()} target="_blank" rel="noopener">{CONTATO.whatsapp.exibicao}</a></p>
+      <a class="bt" href={whats()} target="_blank" rel="noopener" style="justify-self:start">Agendar avaliação</a>
+    </div>
+    <div class="cn rv">
+      <h2>Telefones</h2>
+      <ul>{CONTATO.telefones.map((t) => <li><a href={`tel:${t.tel}`}>{t.exibicao}</a></li>)}</ul>
+    </div>
+    <div class="cn rv">
+      <h2>E-mail e redes</h2>
+      <ul>
+        <li><a href={`mailto:${CONTATO.email}`}>{CONTATO.email}</a></li>
+        <li><a href={CONTATO.redes.instagram} target="_blank" rel="noopener">Instagram @aldosaltini</a></li>
+        <li><a href={CONTATO.redes.facebook} target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </div>
+  </section>
+</Base>

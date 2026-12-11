@@ -1,0 +1,17 @@
+---
+import { Picture } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+interface Props { post: CollectionEntry<'blog'> }
+const { post } = Astro.props;
+const d = post.data;
+const data = d.data.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<article class="cp">
+  <a class="cp-img fr" href={`/${post.id}/`} tabindex="-1" aria-hidden="true">
+    {d.imagem && <Picture src={d.imagem} alt="" widths={[400, 720]} sizes="(max-width: 900px) 100vw, 380px" formats={['avif', 'webp']} fallbackFormat="jpg" loading="lazy" />}
+  </a>
+  <p class="k">{d.categorias[0] ?? 'Artigo'}</p>
+  <h2 class="d"><a href={`/${post.id}/`}>{d.titulo}</a></h2>
+  <p class="cp-d">{d.descricao}</p>
+  <time class="cp-t" datetime={d.data.toISOString().slice(0, 10)}>{data}</time>
+</article>
