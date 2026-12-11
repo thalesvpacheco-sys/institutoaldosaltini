@@ -7,7 +7,7 @@ categorias: ["Implante dentário","Prótese Dentária"]
 imagem: ../../assets/blog/o-que-voce-precisa-saber-ao-implantar-um-dente.jpg
 ---
 
-Implantes dentários fazem parte dos principais procedimentos da [**reabilitação oral**](/conheca-os-beneficios-de-fazer-uma-reabilitacao-oral/) que devolve funcionalidade, qualidade de vida e estética para os pacientes. Por envolver um certo nível de complexidade deve ser realizado apenas por um cirurgião-dentista. Afinal, esse profissional terá a habilidade necessária para identificar a melhor forma de conduzir o processo e, consequentemente, assegurar um prognóstico positivo. 
+Implantes dentários fazem parte dos principais procedimentos da [**reabilitação oral**](/conheca-os-beneficios-de-fazer-uma-reabilitacao-oral/) que devolve funcionalidade, qualidade de vida e estética para os pacientes. Por envolver um certo nível de complexidade deve ser realizado apenas por um cirurgião-dentista. Afinal, esse profissional terá a habilidade necessária para identificar a melhor forma de conduzir o processo e, consequentemente, buscar um prognóstico positivo. 
 
 ## Quando implantar um dente?
 

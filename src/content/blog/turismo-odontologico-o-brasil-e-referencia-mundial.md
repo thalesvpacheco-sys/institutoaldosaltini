@@ -20,7 +20,7 @@ Além de um currículo abrangente na graduação específica em odontologia, com
 
 A **odontologia brasileira** produz conteúdo científico de alto nível, além do reconhecimento por conta da inovação em procedimentos e tecnologias para o desenvolvimento da saúde bucal e tratamentos de ponta. 
 
-O fundador do **Instituto Aldo Saltini**, empresa em Goiânia (GO) com mais de 20 anos no mercado e uma das pioneiras em **odontologia digital**, Aldo Saltini, comenta sobre a formação e a técnica vista no exterior, reconhecida tanto pela comunidade acadêmica, quanto pelos pacientes. 
+O fundador do **Instituto Aldo Saltini**, empresa em Goiânia (GO) com mais de 20 anos no mercado e que trabalha com **odontologia digital**, Aldo Saltini, comenta sobre a formação e a técnica vista no exterior, reconhecida tanto pela comunidade acadêmica, quanto pelos pacientes. 
 
 “A odontologia brasileira é reconhecida como referência de ensino e pesquisa, em que cursamos uma grade específica da área e, posteriormente, cursamos especializações, nas quais as universidades e o corpo docente são referências mundiais”, explica o cirurgião-dentista Aldo Saltini. 
 
@@ -32,13 +32,13 @@ O Brasil tem se tornado cada vez mais atraente para estrangeiros em busca de tra
 
 A excelência tecnológica é um dos principais pilares da odontologia brasileira, com **clínicas modernas e bem equipadas** que utilizam sistemas de imagem avançados e outras inovações para assegurar **resultados de alta qualidade**.
 
-A odontologia digital revolucionou o setor, oferecendo tratamentos mais precisos e rápidos que proporcionam maior conforto ao paciente, conseguindo fazer desde procedimentos mais simples como clareamento dental até reabilitação oral e estética em tempo recorde. 
+A odontologia digital revolucionou o setor, oferecendo tratamentos mais precisos e rápidos que proporcionam maior conforto ao paciente, conseguindo fazer desde procedimentos mais simples como clareamento dental até reabilitação oral e estética. 
 
 “A maioria dos pacientes vindos do exterior que chegam em nosso consultório nos  procuram visando a nossa **formação sólida em odontologia**, pelo **atendimento humanizado** e exclusivo, combinado ao uso de **tecnologia**”, detalha Aldo Saltini. 
 
 ## Odontologia Premium para receber o turista
 
-O Instituto Aldo Saltini tem uma mega estrutura. Um dos diferenciais é possuir laboratório próprio e tecnologia de ponta para o paciente ter a melhor experiência com o seu tratamento.
+O Instituto Aldo Saltini tem uma mega estrutura. Um dos diferenciais é possuir laboratório próprio e tecnologia de ponta para o paciente ter mais conforto no tratamento.
 
 O turismo em saúde bucal permite um tratamento rápido e confortável, envolvendo planejamento e a participação ativa do paciente em um tratamento seguro e que ele consiga visualizar antecipadamente, com ajuda da tecnologia, qual será o resultado do seu tratamento.
 
@@ -70,7 +70,7 @@ No **Instituto Aldo Saltini,** é possível encontrar os seguintes [serviços](/
 
 -   **Cirurgia ortognática**
 
-Além das **facetas de porcelana** e as **lentes de contato dental**, produzidas em laboratório próprio, com procedimentos concluídos em tempo recorde. 
+Além das **facetas de porcelana** e as **lentes de contato dental**, produzidas em laboratório próprio. 
 
 ## Tratamento Premium
 
@@ -80,18 +80,3 @@ Além do ambiente moderno e agradável da clínica, há uma preocupação em sup
 
 A eficiência do tratamento do Instituto Aldo Saltini está relacionada à segurança, agilidade e ao bem-estar de seus pacientes.   
 
-### Veja quais benefícios os pacientes do instituto usufruem em sua estadia:
-
--   **Transfer  in/out**
-
--   **Intérprete**
-
--   **Hospedagem em flats localizados no mesmo local que o Instituto**
-
--   **Alimentação completa e deliciosa em Bistrô exclusivo**
-
--   **Massagem relaxante durante o tratamento**
-
-Pensa que acabou? Além do tratamento em odontologia, o instituto possui em seus serviços o melhor da estética brasileira: é o [**Spa Beauty Salt**](https://spabeautysalt.com.br/)**,** com procedimentos de rejuvenescimento facial, depilação a laser, massagens diversas, entre outros. 
-
-O intuito é reunir, em um único local, tratamentos de saúde bucal e estéticos, que transformam não só sorrisos e imagem pessoal, mas que potencialize a autoestima do indivíduo de modo integral.

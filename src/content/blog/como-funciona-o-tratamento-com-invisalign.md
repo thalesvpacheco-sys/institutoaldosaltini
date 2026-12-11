@@ -9,11 +9,11 @@ imagem: ../../assets/blog/como-funciona-o-tratamento-com-invisalign.jpg
 
 Discrição e conforto. É resumidamente o que podemos atribuir ao tratamento ortodôntico projetado com o uso do Invisalign. 
 
-A transformação do sorriso dos sonhos com o Invisalign, caiu no gosto das celebridades e atletas de alta performance, atraindo holofotes para os alinhadores transparentes e personalizados, proporcionando um tratamento discreto e esteticamente agradável. 
+O Invisalign usa alinhadores transparentes e personalizados, proporcionando um tratamento discreto e esteticamente agradável. 
 
 Mas qual é a diferença desse avançado sistema de tratamento ortodôntico para os aparelhos tradicionais?  A qualificação profissional do odontólogo aliada ao uso de tecnologia no consultório é a chave! 
 
-Saiba o segredo discreto na conquista de um sorriso perfeito. Vamos juntos?
+Saiba como funciona esse tratamento discreto. Vamos juntos?
 
 ## O processo de transformação
 

@@ -22,8 +22,11 @@ RedirectMatch 404 /\.git
   # medicina, estética e loja saem do ar: vão para a home; categorias do blog vão para /blog/
   RewriteRule ^(medicina|estetica|loja|carrinho|finalizar-compra|minha-conta|instituto-aldo-saltini-odontologia-saude-e-estetica)(/.*)?$ / [R=301,L]
   RewriteRule ^category/ /blog/ [R=301,L]
+  RewriteRule ^tag/ /blog/ [R=301,L]
   RewriteRule ^blog/page/ /blog/ [R=301,L]
-  # Os 54 artigos do blog antigo foram migrados e mantêm o endereço /<nome>/.
+  # Artigos retirados em 11/12/2026 (botox, peeling e fios: serviços fora da odontologia).
+  RewriteRule ^(conheca-os-melhores-tratamentos-com-botox-da-atualidade|cuidados-indispensaveis-no-pos-peeling|fios-de-sustentacao-entenda-como-funciona-esse-procedimento)/?$ /blog/ [R=301,L]
+  # Os outros 51 artigos do blog antigo foram migrados e mantêm o endereço /<nome>/.
 </IfModule>
 
 # Só os arquivos com hash no nome (/_astro/) ficam em cache por 1 ano; favicon e og.jpg não

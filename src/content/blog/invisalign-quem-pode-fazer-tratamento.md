@@ -36,5 +36,5 @@ Apesar de o uso do **Invisalign** parecer simples, precisa de atenção. Isso po
 
 O primeiro passo para começar o tratamento pelo alinhador invisível é usando o scanner iTero Element. Assim, seu ortodontista terá rapidamente um escaneamento 3D dos seus dentes e um mapa para o planejamento do seu tratamento. Especialmente feito para você.
 
-O segundo passo é um momento chave para o sucesso do seu tratamento. Seu ortodontista garantirá que os alinhadores se encaixarão adequadamente aos seus dentes, responderá suas dúvidas e dirá o que esperar do tratamento.  
+O segundo passo é um momento chave para o sucesso do seu tratamento. Seu ortodontista verificará se os alinhadores se encaixam adequadamente aos seus dentes, responderá suas dúvidas e dirá o que esperar do tratamento.  
 O terceiro passo é para depois do tratamento concluído, é importante usar a contenção. Isto é, a barreira é usada em todos os casos de tratamentos odontológicos de correção dental. Agora, é só perceber a transformação do seu sorriso com o sistema de alinhadores mais avançado do mundo.

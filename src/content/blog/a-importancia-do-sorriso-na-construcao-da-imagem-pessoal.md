@@ -7,7 +7,7 @@ categorias: ["Estética"]
 imagem: ../../assets/blog/a-importancia-do-sorriso-na-construcao-da-imagem-pessoal.jpg
 ---
 
-No Instituto Aldo Saltini, compreendemos que um sorriso harmonioso vai além da simples estética, ele deve refletir a individualidade e a naturalidade de cada paciente. Utilizando técnicas de visagismo e a mais alta tecnologia odontológica, criamos sorrisos que se integram perfeitamente às características faciais, promovendo autoconfiança e bem-estar.
+No Instituto Aldo Saltini, compreendemos que um sorriso harmonioso vai além da simples estética, ele deve refletir a individualidade e a naturalidade de cada paciente. Utilizando técnicas de visagismo e a mais alta tecnologia odontológica, planejamos sorrisos que se integram às características faciais, promovendo autoconfiança e bem-estar.
 
 ## Primeira impressão e comunicação
 
@@ -23,11 +23,11 @@ A saúde bucal está diretamente relacionada à autoconfiança. Um sorriso perso
 
 ## Saúde bucal e cuidados integrais
 
-Manter uma boa higiene bucal é crucial não apenas para a estética, mas também para a saúde geral. Problemas bucais podem estar relacionados a doenças sistêmicas como diabetes e problemas cardíacos. No Instituto Aldo Saltini, oferecemos tratamentos de ponta para garantir a saúde integral do seu sorriso, respeitando sua naturalidade.
+Manter uma boa higiene bucal é crucial não apenas para a estética, mas também para a saúde geral. Problemas bucais podem estar relacionados a doenças sistêmicas como diabetes e problemas cardíacos. No Instituto Aldo Saltini, oferecemos tratamentos de ponta para cuidar da saúde integral do seu sorriso, respeitando sua naturalidade.
 
 ## Tecnologia de ponta
 
-A tecnologia é um dos grandes diferenciais da odontologia brasileira e do Instituto Aldo Saltini. Utilizamos escaneamento intra-oral, impressoras 3D, entre outros avanços, para proporcionar tratamentos cada vez mais rápidos, previsíveis e confortáveis. Em muitos casos, é possível realizar o Day Clinic ou Spa Dental, em que a maioria dos tratamentos são feitos em um dia, com uma equipe multidisciplinar à disposição.
+A tecnologia é um dos grandes diferenciais da odontologia brasileira e do Instituto Aldo Saltini. Utilizamos escaneamento intra-oral, impressoras 3D, entre outros avanços, para proporcionar tratamentos cada vez mais rápidos, previsíveis e confortáveis. Em muitos casos, é possível realizar o Day Clinic ou Spa Dental, em que, em casos selecionados, os tratamentos são feitos em um dia, com uma equipe multidisciplinar à disposição.
 
 ## Consultas e planejamento personalizado
 
@@ -37,4 +37,4 @@ O primeiro contato com nossos pacientes é feito por meio de uma pré-consulta v
 
 ## Um sorriso harmonioso e natural é reflexo de cuidado pessoal e impacta significativamente a imagem e a saúde integral. No Instituto Aldo Saltini, utilizamos visagismo e tecnologias avançadas para criar sorrisos que promovem autoconfiança e bem-estar.
 
-## Invista em seu sorriso com a excelência e dedicação do nosso instituto!
+## Invista em seu sorriso

@@ -7,7 +7,7 @@ categorias: ["Julho Laranja"]
 imagem: ../../assets/blog/julho-laranja-cuidados-bucais-para-criancas.jpg
 ---
 
-Os cuidados com a saúde bucal começam na infância. A campanha do “Julho Laranja” representa uma necessidade genuína de informar e sensibilizar a sociedade sobre a importância das consultas ortodônticas e preventivas com relação à oclusão dentária. Em outras palavras, evidenciam que os tratamentos ortodônticos podem começar ainda na dentição mista e, assim, garantir uma melhor performance e eficiência no prognóstico. 
+Os cuidados com a saúde bucal começam na infância. A campanha do “Julho Laranja” representa uma necessidade genuína de informar e sensibilizar a sociedade sobre a importância das consultas ortodônticas e preventivas com relação à oclusão dentária. Em outras palavras, evidenciam que os tratamentos ortodônticos podem começar ainda na dentição mista e, assim, favorecer uma melhor performance e eficiência no prognóstico. 
 
 De acordo com pesquisadores da Universidade de São Paulo (USP), a primeira avaliação com ortodontista pode começar a partir dos 6 anos de idade. Essa atenção precoce acaba sendo fundamental para intervir em casos de elevada complexidade terapêutica. Nessas situações, o tempo é precioso. Ou seja, quanto antes o tratamento começar, melhores são os resultados obtidos. 
 
@@ -25,4 +25,4 @@ Desde 2019 a comunidade da Odontologia, Odontopediatria e Ortodontia atuam de ma
 
 O [**desalinhamento dos dentes**](/dentes-tortos-podem-afetar-sua-saude/), como falamos anteriormente, desencadeiam uma série de problemas de saúde que interferem diretamente na autoestima e qualidade de vida. Em resumo, a campanha “Julho Laranja”, confirma que prevenir continua sendo a melhor opção, sobretudo quando se trata de saúde bucal. É mais simples, tranquilo e, inclusive, econômico a médio e longo prazo. 
 
-Para saber mais informações sobre o cuidado odontológico em crianças, confira nosso texto [**aqui**](/motivos-para-investir-na-reabilitacao-oral-infantil/). No Instituto Aldo Saltini você encontra profissionais multidisciplinares e habilitados a desenvolver um completo cuidado com a sua saúde, as avaliações são gratuitas. Saiba mais informações sobre os serviços pelo nosso [**site**](/).
+Para saber mais informações sobre o cuidado odontológico em crianças, confira nosso texto [**aqui**](/motivos-para-investir-na-reabilitacao-oral-infantil/). No Instituto Aldo Saltini você encontra profissionais multidisciplinares e habilitados a desenvolver um completo cuidado com a sua saúde. Saiba mais informações sobre os serviços pelo nosso [**site**](/).

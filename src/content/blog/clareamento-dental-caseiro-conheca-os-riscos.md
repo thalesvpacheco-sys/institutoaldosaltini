@@ -21,6 +21,6 @@ Portanto, antes de escolher esse tipo de procedimento de resultado duvidoso, con
 
 **Conheça o**  **Instituto Aldo Saltini**
 
-Aqui você pode ter acesso a uma avaliação gratuita. O profissional irá te direcionar para o tratamento mais indicado para sua saúde bucal. Temos profissionais habilitados a desenvolver um completo cuidado com a sua saúde. 
+Em uma avaliação, o profissional irá te direcionar para o tratamento mais indicado para sua saúde bucal. Temos profissionais habilitados a desenvolver um completo cuidado com a sua saúde. 
 
 Saiba mais informações sobre os serviços pelo nosso [**site**](/).

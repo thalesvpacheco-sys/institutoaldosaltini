@@ -21,11 +21,9 @@ E quando a fome bater à porta, prepare-se para uma explosão de sabores com pra
 
 Mas Goiânia não se limita apenas ao entretenimento – é também um polo de eventos corporativos e turismo em saúde.
 
-## Excelência em Turismo Odontológico
+## Turismo odontológico
 
-No Instituto Aldo Saltini, combinamos tecnologia de ponta e uma equipe especializada para proporcionar uma transformação única para o seu sorriso. Goiânia não é apenas um destino turístico de lazer, mas também um centro de excelência em turismo odontológico.
-
-A clínica está preparada para oferecer o melhor da odontologia brasileira, garantindo uma experiência única e completa para nossos pacientes, em tempo recorde!
+No Instituto Aldo Saltini, combinamos tecnologia de ponta e uma equipe especializada para cuidar do seu sorriso. Goiânia não é apenas um destino turístico de lazer, mas também um destino de turismo odontológico.
 
 Serviços Exclusivos
 
@@ -40,4 +38,4 @@ Para tornar sua estadia ainda mais agradável, oferecemos uma variedade de servi
 
 Entregue-se à Goiânia e aproveite um destino que atende às suas necessidades de lazer, estética e saúde. Com uma combinação única de belezas naturais, cultura vibrante e excelência em serviços de saúde, a cidade é o lugar perfeito para quem busca uma experiência inesquecível.
 
-Aproveite tudo o que Goiânia tem a oferecer e descubra como essa cidade pode proporcionar momentos memoráveis. No **Instituto Aldo Saltini**, estamos comprometidos em oferecer o melhor para nossos pacientes, unindo tecnologia, conforto e um atendimento personalizado.
+Aproveite tudo o que Goiânia tem a oferecer e descubra como essa cidade pode proporcionar momentos memoráveis. No **Instituto Aldo Saltini**, estamos comprometidos com nossos pacientes, unindo tecnologia, conforto e um atendimento personalizado.

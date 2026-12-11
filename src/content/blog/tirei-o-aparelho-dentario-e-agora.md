@@ -13,7 +13,7 @@ O processo do aparelho odontológico nem sempre é fácil, e exige pelo menos pa
 
 Tirar o aparelho é sinal que seus dentes estão alinhados, e a preocupação agora é mantê-los assim. Por isso a contenção é indispensável no pós-tratamento, que vai evitar que todo o tempo e investimento feitos sejam perdidos. 
 
-A contenção é um aparelho móvel feito sob medida para se encaixar na parte superior da boca, e com tempo de uso determinado pelo seu dentista ela vai garantir o alinhamento dos dentes mesmo após a retirada do aparelho odontológico. 
+A contenção é um aparelho móvel feito sob medida para se encaixar na parte superior da boca, e com tempo de uso determinado pelo seu dentista ela ajuda a manter o alinhamento dos dentes após a retirada do aparelho odontológico. 
 
 Enquanto isso, as contenções fixas são feitas na parte inferior da boca, mas calma, elas são totalmente invisíveis, isso porque são colocadas na parte inferior e interna dos dentes, o que além de não afetar a estética, facilita a higiene bucal.  
 
@@ -23,4 +23,4 @@ Escolher qual aparelho será utilizado no tratamento vai interferir no seu pós,
 
 **Ir ao dentista e higiene bucal vão continuar sendo fundamentais**  
 
-Durante o tratamento as visitas são constantes, e embora você não precise mais continuar visitando o seu dentista mensalmente, isso não quer dizer que você vai poder abandonar de vez as consultas. Além, é claro, da higiene bucal que agora vai estar muito facilitada pela ausência do aparelho, e que só quem precisou conviver com o aparelho por longos anos sabe a diferença que faz. Não perca seu novo sorriso por falta de cuidado, tenha com você os melhores profissionais e não corra riscos.
+Durante o tratamento as visitas são constantes, e embora você não precise mais continuar visitando o seu dentista mensalmente, isso não quer dizer que você vai poder abandonar de vez as consultas. Além, é claro, da higiene bucal que agora vai estar muito facilitada pela ausência do aparelho, e que só quem precisou conviver com o aparelho por longos anos sabe a diferença que faz. Não perca seu novo sorriso por falta de cuidado: mantenha o acompanhamento com o seu dentista.

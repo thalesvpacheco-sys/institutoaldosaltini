@@ -8,7 +8,7 @@ Briefing completo: `PROMPT.md`. Copy do cliente: `docs/copy-novo-site.docx` (tra
 - CSS puro com variáveis (`src/styles/site.css`, tudo num arquivo). Sem framework de CSS.
 - Movimento: GSAP + ScrollTrigger + Lenis, pelo npm (nada de CDN). `src/scripts/base.ts` (menu e cabeçalho, sempre) só baixa `movimento.ts` no desktop sem "reduzir movimento". No celular não há GSAP: o CSS entrega o estado final.
 - Fonte única: Manrope (variável, @fontsource-variable). Nada de Google Fonts (LGPD e velocidade).
-- Imagens em `src/assets/imagens`, sempre pelo componente `Foto.astro` (AVIF + WebP + tamanhos responsivos, lazy abaixo da dobra).
+- Imagens em `src/assets/imagens`, sempre pelo componente `Foto.astro` (AVIF + WebP + tamanhos responsivos, lazy abaixo da dobra). O glob do `Foto.astro` empacota tudo o que está nessa pasta, então ali só fica o que está no ar. Fotos guardadas para depois (Raquel, Vitória, Adriana, banners de medicina/estética/nutrição etc.) ficam em `src/assets/acervo/`: para usar, mover de volta.
 
 ## Comandos
 - `npm run dev`: servidor local.
@@ -23,7 +23,7 @@ Briefing completo: `PROMPT.md`. Copy do cliente: `docs/copy-novo-site.docx` (tra
 
 ## Estrutura
 - Páginas: `/` (home), `/tratamentos/`, `/o-instituto-aldo-saltini/`, `/coworking/`, `/contato/`, `/blog/` (paginado, 12 por página) e `404`. Cada uma em `src/pages/<nome>/index.astro`, com title, description, trilha (BreadcrumbList) e JSON-LD próprios via `Base.astro` (props `trilha` e `ld`). A home linka para todas; o menu e o rodapé também.
-- **Blog**: 54 artigos migrados do WordPress (API JSON, 10/12/2026) para `src/content/blog/<slug>.md` (coleção em `src/content.config.ts`); imagens de destaque em `src/assets/blog/`. O nome do arquivo é a URL (`/<slug>/`, igual à do site antigo, por isso a rota `src/pages/[slug].astro`). Novo artigo = novo .md com titulo, descricao, data, atualizado, categorias e imagem. Textos migrados sem reescrita, só sem o rodapé padrão de redes; links de WhatsApp trocados pelo número oficial; o depoimento de paciente do artigo de turismo odontológico foi retirado. Trechos a revisar: `docs/revisao-blog.md` (fora do git).
+- **Blog**: 51 artigos migrados do WordPress (API JSON, 10/12/2026) para `src/content/blog/<slug>.md` (coleção em `src/content.config.ts`); imagens de destaque em `src/assets/blog/`. O nome do arquivo é a URL (`/<slug>/`, igual à do site antigo, por isso a rota `src/pages/[slug].astro`). Novo artigo = novo .md com titulo, descricao, data, atualizado, categorias e imagem. Textos migrados sem reescrita, só sem o rodapé padrão de redes; links de WhatsApp trocados pelo número oficial; o depoimento de paciente do artigo de turismo odontológico foi retirado. Em 11/12/2026 saiu tudo o que tinha risco jurídico (gratuidade, promessa de resultado, prazo sem "em casos selecionados", superlativos, pioneirismo, celebridades, Spa Beauty Salt, nutrição, benefícios de estadia, números sem fonte) e 3 artigos fora da odontologia (botox, peeling, fios: 301 para /blog/). Registro: `docs/revisao-blog.md`; originais em `docs/blog-retirado/` (fora do git). Artigo novo ou editado segue as mesmas regras.
 - Topo das internas: `PageHead.astro` (trilha visível + rótulo + H1 + lead). Fecho: `CtaFinal.astro`.
 - `src/data/`: textos e contatos fora dos componentes (`site.ts`, `copy.ts` com os recortes da home em `RECORTES`, `equipe.ts`).
 - `src/components/`: Header, Footer, Logo, Foto; `home/` com Hero, Manifesto, Historia, Tratamentos, Equipe, Coworking, Banner, Contato.
@@ -49,14 +49,14 @@ Briefing completo: `PROMPT.md`. Copy do cliente: `docs/copy-novo-site.docx` (tra
 - Formulário: não há. Todos os CTAs abrem o WhatsApp (sem servidor, nada é guardado, sem cookies nem analytics por enquanto).
 - Horário: seg a sex 8h–18h, sáb e dom fechado, só da unidade Goiânia (ficha do Google, Ed. Santorini, passada pelo Thales em 10/12). Aparecida: não informado, não aparece.
 - Equipe no ar: só Dr. Aldo, Dra. Camilla e Dra. Kallita (nome + função + CRO). Raquel Fróes, Vitória (CRN) e Adriana ficam fora até haver dados.
-- 301 (em `public/.htaccess`): /contato/ e /o-instituto-aldo-saltini/ mantêm o endereço; /odontologia/ e /servicos-odontologicos-goiania/ → /tratamentos/; medicina, estética e loja → home; /category/* e /blog/page/* → /blog/. Os artigos do blog mantêm o endereço.
+- 301 (em `public/.htaccess`): /contato/ e /o-instituto-aldo-saltini/ mantêm o endereço; /odontologia/ e /servicos-odontologicos-goiania/ → /tratamentos/; medicina, estética e loja → home; /category/*, /tag/* e /blog/page/* → /blog/. Conferido contra o wp-sitemap do site antigo (199 URLs) em 11/12/2026: todas cobertas. Os artigos do blog mantêm o endereço.
 
 ## Pendências do cliente (fora do site até chegarem)
 - **Obrigatórios na publicidade odontológica (CFO)**: inscrição da clínica no CRO-GO, responsável técnico e CNPJ/razão social. O rodapé hoje mostra só "Responsável: Dr. Aldo Saltini, CRO-GO 6655".
 - Política de privacidade (sem link no rodapé; o site não coleta dados nem usa cookies).
 - Horário de Aparecida; função e registro de Raquel Fróes; CRN da Vitória; dados da Adriana.
 - Fotos do co-working; logo em vetor; fotos da equipe em maior resolução (as atuais têm 600×900).
-- **Revisão do blog pelo Dr. Aldo** antes do lançamento (promessas, "avaliações gratuitas", percentuais, celebridade, serviços de estética que o site novo não oferece): ver `docs/revisao-blog.md`.
+- Blog: os trechos de risco jurídico já saíram (ver `docs/revisao-blog.md`). Confirmar com o cliente se o "pioneiro em odontologia digital em Goiás" da copy nova tem comprovação.
 - Páginas por tratamento: ainda sem copy própria.
 - Onde fica o Co-Working Salt (a copy não diz a unidade): a página /coworking/ não cita cidade.
 

@@ -1,17 +1,17 @@
 ---
 titulo: "Protocolo com lentes de contato dental inovador em Goiânia"
-descricao: "Transformar o sorriso com lentes de contato dental ficou mais rápido e eficiente com o protocolo exclusivo do Instituto Aldo Saltini, em Goiânia (GO)."
+descricao: "Conheça o protocolo de lentes de contato dental do Instituto Aldo Saltini, em Goiânia (GO)."
 data: 2021-05-31
 atualizado: 2021-05-31
 categorias: ["Lente de contato dental"]
 imagem: ../../assets/blog/protocolo-com-lentes-de-contato-dental-inovador-em-goiania.jpg
 ---
 
-Transformar o sorriso com lentes de contato dental ficou mais rápido e eficiente com o protocolo exclusivo do Instituto Aldo Saltini. A partir de um laboratório próprio, montado com equipamentos modernos que incluem engenharia alemã e impressora 3D, a equipe multidisciplinar consegue promover mudanças significativas e efetivas na saúde e estética dos pacientes. 
+Conheça o protocolo de lentes de contato dental do Instituto Aldo Saltini. A partir de um laboratório próprio, montado com equipamentos modernos que incluem engenharia alemã e impressora 3D, a equipe multidisciplinar consegue promover mudanças significativas e efetivas na saúde e estética dos pacientes. 
 
 Os tratamentos que envolvem a confecção e cimentação das peças de porcelana e cerâmica são considerados revolucionários. Quando em comparação a outros procedimentos, as vantagens ficam ainda mais evidentes. Tudo isso porque elimina imperfeições na dentição de maneira ágil, eficiente e duradoura. 
 
-Todo o processo deve ser conduzido por um cirurgião-dentista especialista. Dessa maneira, se garante a excelência na execução deste procedimento que oferece estética e função aos dentes. O Dr. Aldo Saltini foi um dos pioneiros no segmento odontológico em Goiânia. Com isso, conquistou um espaço de referência na prática avançada e tecnológica em odontologia. 
+Todo o processo deve ser conduzido por um cirurgião-dentista especialista. Trata-se de um procedimento que oferece estética e função aos dentes. 
 
 ## Lentes de contato dental
 
@@ -23,6 +23,6 @@ Como falamos anteriormente no nosso site, no texto sobre cimentação das peças
 
 As lentes de contato dental foram incorporadas na odontologia há mais ou menos 30 anos. Desde então, passa por uma série de atualizações que aperfeiçoam a técnica. O sistema CAD/CAM 3D, por exemplo, demonstrou o potencial de combinar tecnologia com tratamento odontológico. 
 
-No Instituto Aldo Saltini, a habilidade do cirurgião-dentista com o sistema, aliada ao laboratório digital **Salt Lab** aceleram, ainda mais, o processo de transformação de sorrisos. Logo, torna possível a mudança em até [**24 horas**](/transformar-o-sorriso/), visto que todas as peças são produzidas no próprio Instituto. Já pensou ter um novo sorriso em tempo recorde? Essa é a proposta desta clínica moderna em Goiânia. Entenda a trilha do paciente: 
+No Instituto Aldo Saltini, a habilidade do cirurgião-dentista com o sistema, aliada ao laboratório digital **Salt Lab** aceleram, ainda mais, o processo de transformação de sorrisos. Logo, em casos selecionados, torna possível a mudança em até [**24 horas**](/transformar-o-sorriso/), visto que todas as peças são produzidas no próprio Instituto. Entenda a trilha do paciente: 
 
 **scanner bucal ➝ mockup ➝ escolha da cor ➝ confecção das lentes ➝ cimentação**

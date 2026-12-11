@@ -15,7 +15,7 @@ Em resumo, a prótese dentária fixa funciona como uma alternativa para quem nã
 
 Essa técnica que devolve a estética e funcionalidade dos dentes possui uma densa trajetória. Conforme relatos de estudos, os primeiros vestígios datam de meados  dos séculos IV e V a.C. Estima-se, portanto, que povos egípcios, maias e japoneses fabricavam, empiricamente, próteses dentárias. Com o avançar do tempo e o desenvolvimento tecnológico, esse tratamento se tornou ainda mais requintado e preciso. 
 
-Uma das evoluções mais significativas, certamente, foi a fabricação dos dentes. Atualmente, é possível fabricar próteses dentárias verossímeis e em pouquíssimo tempo. O processo se assemelha, em partes, com a confecção de **lentes e facetas dentais**, como explicamos [neste outro texto](/faceta-de-porcelana-ou-lente-de-contato-dental-descubra-qual-a-diferenca/). Porém, como falamos anteriormente por aqui, cada paciente precisa passar por uma criteriosa avaliação para garantir o melhor tratamento e prognóstico. 
+Uma das evoluções mais significativas, certamente, foi a fabricação dos dentes. Atualmente, é possível fabricar próteses dentárias verossímeis e em pouquíssimo tempo. O processo se assemelha, em partes, com a confecção de **lentes e facetas dentais**, como explicamos [neste outro texto](/faceta-de-porcelana-ou-lente-de-contato-dental-descubra-qual-a-diferenca/). Porém, como falamos anteriormente por aqui, cada paciente precisa passar por uma criteriosa avaliação para definir o tratamento mais indicado. 
 
 ## Principais vantagens
 

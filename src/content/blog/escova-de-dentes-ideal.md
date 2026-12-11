@@ -35,4 +35,4 @@ Se você faz parte daquele grupo de pessoas que compram uma escova e apenas faze
 
 Embora tenha sido dito a importância da troca periódica, de no mínimo três meses,  pessoas contaminadas pelo Covid-19 devem realizar a troca após a doença. A melhor maneira de armazenar a escova é em local protegido e sem contato com outras escovas. Logo, o ideal é utilizar protetores específicos. Outra dica de ouro é sempre secá-la após o uso, de modo a evitar fungos e bactérias. 
 
-No **Instituto Aldo Saltini** você encontra dentistas e profissionais multidisciplinares, habilitados a desenvolver um completo cuidado com a sua saúde, as avaliações são gratuitas. Saiba mais informações sobre os serviços pelo nosso [**site**](/).
+No **Instituto Aldo Saltini** você encontra dentistas e profissionais multidisciplinares, habilitados a desenvolver um completo cuidado com a sua saúde. Saiba mais informações sobre os serviços pelo nosso [**site**](/).

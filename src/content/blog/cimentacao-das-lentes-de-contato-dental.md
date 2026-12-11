@@ -1,13 +1,13 @@
 ---
 titulo: "Cimentação das lentes de contato dental: entenda como funciona"
-descricao: "Com as lentes de contato dental pode-se transformar um sorriso em menos de 48 horas. Por isso, é a melhor opção para corrigir falhas na dentição ou mordida."
+descricao: "Com as lentes de contato dental pode-se, em casos selecionados, transformar um sorriso em menos de 48 horas. É uma opção para corrigir falhas na dentição ou mordida."
 data: 2020-11-24
 atualizado: 2020-12-08
 categorias: ["Lente de contato dental","Odontologia"]
 imagem: ../../assets/blog/cimentacao-das-lentes-de-contato-dental.jpg
 ---
 
-Com as **lentes de contato dental** é possível transformar um sorriso em menos de 48 horas. A eficiência desse procedimento, aliada aos resultados funcionais e estéticos, o consolidam como a melhor opção para quem procura corrigir possíveis falhas na dentição ou mordida. Por ser um tratamento consideravelmente novo ainda existem muitas dúvidas e incertezas sobre como funciona todo o processo. Continue a leitura desse texto para descobrir alguns detalhes importantes, sobretudo, sobre a cimentação. 
+Com as **lentes de contato dental** é possível, em casos selecionados, transformar um sorriso em menos de 48 horas. A eficiência desse procedimento, aliada aos resultados funcionais e estéticos, o tornam uma opção para quem procura corrigir possíveis falhas na dentição ou mordida. Por ser um tratamento consideravelmente novo ainda existem muitas dúvidas e incertezas sobre como funciona todo o processo. Continue a leitura desse texto para descobrir alguns detalhes importantes, sobretudo, sobre a cimentação. 
 
 ## Lentes de contato dental
 

@@ -23,4 +23,4 @@ Por ser uma camada mais interna do dente, o processo de clareamento tende a ser 
 
 O tempo naturalmente desgasta os nossos dentes, e ocorre a junção do processo de manchas que vimos anteriormente, o esmalte fica mais fino e a dentina tende a ficar cada vez mais escura, ou seja, naturalmente seus dentes ficam mais amarelados, e esse processo independe da nossa higiene bucal diária. Mas como nas manchas intrínsecas, elas também podem ser tratadas. 
 
-Hoje há vários tratamentos que conseguem trazer de volta a coloração do seu sorriso, mas para ter o melhor resultado, é preciso ter os melhores profissionais fazendo esse acompanhamento. Deixe seu sorriso amarelo no passado, marque sua avaliação no Instituto Aldo Saltini.
+Hoje há vários tratamentos que conseguem trazer de volta a coloração do seu sorriso, mas o resultado depende de acompanhamento profissional. Deixe seu sorriso amarelo no passado, marque sua avaliação no Instituto Aldo Saltini.

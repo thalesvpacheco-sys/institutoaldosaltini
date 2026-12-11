@@ -21,7 +21,7 @@ A **cárie precoce** ocorre quando se percebe uma ou mais superfícies cariadas 
 
 Mais do que apenas garantir que as crianças continuem sorrindo livremente, a reabilitação oral infantil possibilita a restauração da função mastigatória e demais funcionalidades essenciais para a qualidade de vida. Além de todos os benefícios desse tratamento, Mariz (2018) ainda lista o desempenho fonético, a prevenção de maus hábitos orais e de possível perturbação psicológica. 
 
-A perda de um ou mais dentes de forma natural durante a troca para a dentição permanente, usualmente, causa bullying entre as crianças. Mas, quando a perda do dente decíduo é prematura e causada por cáries ou condições congênitas, os efeitos psicológicos podem ser ainda maiores. Com isso, o tratamento dos dentes decíduos com obturação ou a inserção de próteses infantis garantem a saúde dos pequenos por completo.  
+A perda de um ou mais dentes de forma natural durante a troca para a dentição permanente, usualmente, causa bullying entre as crianças. Mas, quando a perda do dente decíduo é prematura e causada por cáries ou condições congênitas, os efeitos psicológicos podem ser ainda maiores. Com isso, o tratamento dos dentes decíduos com obturação ou a inserção de próteses infantis contribuem para a saúde dos pequenos.  
 
 Em estudos clínicos práticos e da literatura acadêmica, os benefícios obtidos a partir da reabilitação oral infantil são significativos. De tal forma que além de melhorar a mastigação e nutrição do organismo, as crianças também apresentam um bem-estar psicológico após o tratamento. 
 

@@ -11,7 +11,7 @@ A pandemia causada pela Covid-19 expôs uma relação que poucas pessoas sabiam 
 
 O Ministério da Saúde, por meio das [**Diretrizes da Política Nacional de Saúde Bucal**](https://bvsms.saude.gov.br/bvs/publicacoes/politica_nacional_brasil_sorridente.htm) fez saber que aspectos sociais e, inclusive, emocionais fazem parte das ações de proteção à saúde. Nesse sentido, com a chegada da campanha Setembro Amarelo, tem-se um cenário positivo para discutir a importância do acompanhamento multidisciplinar.
 
-Inclusive, com a proposta de englobar diferentes aspectos do bem-estar, o Instituto Aldo Saltini montou uma estrutura plural. Em outras palavras, atendem na clínica profissionais de áreas distintas da saúde que vão desde cirurgiões-dentistas, nutricionistas até psiquiatras. Por essa razão, trouxemos alguns pontos que se relacionam entre o estado emocional/psicológico com a saúde da boca. 
+Por essa razão, trouxemos alguns pontos que se relacionam entre o estado emocional/psicológico com a saúde da boca. 
 
 ## Ansiedade
 
@@ -31,4 +31,4 @@ Lembra quando falamos que a saúde bucal também pode trazer prejuízos emociona
 
 Então, ficou com vontade de priorizar a sua saúde bucal? Leia a nossa matéria sobre [**10 passos fundamentais**](/saude-bucal/) para alcançar uma boa qualidade na saúde dos dentes e da boca. 
 
-Sente que precisa de um check-up completo do seu sorriso, dente e estética? O Instituto Aldo Saltini é o lugar certo. Temos profissionais multidisciplinares e habilitados a desenvolver um completo cuidado com a sua saúde. Nossas avaliações são gratuitas. Saiba mais sobre os serviços pelo [**site**](/).
+Sente que precisa de um check-up completo do seu sorriso, dente e estética? O Instituto Aldo Saltini é o lugar certo. Temos profissionais multidisciplinares e habilitados a desenvolver um completo cuidado com a sua saúde. Saiba mais sobre os serviços pelo [**site**](/).

@@ -21,7 +21,7 @@ O tratamento ortodôntico faz do seu sorriso mais saudável e agradável, para q
 
 É muito comum o dentista ser procurado depois que algumas alterações sejam notadas, ou seja, depois que certas más formações já estejam instauradas. Mas o ideal é que o acompanhamento seja feito mesmo antes do aparecimento dos primeiros dentes, isso evita que problemas futuros se estabeleçam. 
 
-A partir dos três anos já é possível fazer as primeiras avaliações, para verificar se há tendências para futuros problemas. O uso de aparelhos odontológicos só é indicado a partir dos 7 anos, mas o acompanhamento preventivo já pode realizar pequenas intervenções para garantir o desenvolvimento correto dos dentes.
+A partir dos três anos já é possível fazer as primeiras avaliações, para verificar se há tendências para futuros problemas. O uso de aparelhos odontológicos só é indicado a partir dos 7 anos, mas o acompanhamento preventivo já pode realizar pequenas intervenções para favorecer o desenvolvimento correto dos dentes.
 
 **JULHO LARANJA** 
 

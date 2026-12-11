@@ -33,4 +33,4 @@ Por ser uma parte essencial da plena saúde bucal, qualquer intervenção na gen
 
 Apesar de ser rápida e simples, a gengivoplastia tem um pós-operatório que exige cautela. O paciente deve, no período de uma semana, se alimentar com refeições leves de consistência pastosa ou sólida; evitar esforços físicos e ingestão de bebidas alcoólicas; utilizar a medicação e fazer a higiene bucal conforme orientação do dentista. 
 
-No **Instituto Aldo Saltini** realizamos esse [**procedimento e muitos outros.**](/saiba-quais-tratamentos-voce-pode-fazer-no-instituto-aldo-saltini/)  Aqui você encontra profissionais multidisciplinares e habilitados a desenvolver um completo cuidado com a sua saúde, as avaliações são gratuitas. Saiba mais informações sobre os serviços pelo nosso [**site**](/).
+No **Instituto Aldo Saltini** realizamos esse [**procedimento e muitos outros.**](/saiba-quais-tratamentos-voce-pode-fazer-no-instituto-aldo-saltini/)  Aqui você encontra profissionais multidisciplinares e habilitados a desenvolver um completo cuidado com a sua saúde. Saiba mais informações sobre os serviços pelo nosso [**site**](/).

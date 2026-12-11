@@ -7,7 +7,7 @@ categorias: ["Procedimentos"]
 imagem: ../../assets/blog/clareamento-dental-a-laser-ou-caseiro-qual-escolher.jpg
 ---
 
-Dentes brancos são um dos requisitos para um belo sorriso e, por isso, a procura por clareamento dental aumenta cerca de 30% ao ano, segundo o Conselho Federal de Odontologia (CFO). Ao mesmo tempo, viralizam na internet dicas caseiras que recomendam o uso de limão, bicarbonato, carvão e casca de laranja para o branqueamento dentário. Mas será que esses tratamentos funcionam? Vale a pena se arriscar? 
+Dentes brancos são um dos requisitos para um belo sorriso. Ao mesmo tempo, viralizam na internet dicas caseiras que recomendam o uso de limão, bicarbonato, carvão e casca de laranja para o branqueamento dentário. Mas será que esses tratamentos funcionam? Vale a pena se arriscar? 
 
 ## Sorriso mais branco em um passe de mágica?
 
@@ -17,7 +17,7 @@ Antes de fazer o clareamento dental em casa, é indispensável consultar um dent
 
 ## Clareamento no consultório
 
-Na segurança de uma clínica especializada em clareamento dentário, o profissional garante um sorriso mais bonito. O tratamento com uso de laser intensifica a recuperação das áreas manchadas e o branqueamento dos dentes como um todo, garantindo a diminuição de pelo menos dois dons. O cirurgião-dentista utiliza um gel clareador que possui a formulação ácida capaz que quebrar as partículas de pigmento encontradas nos dentes amarelados. E, para potencializar os resultados clínicos a laser, indica produtos para o paciente utilizar em casa sob supervisão. 
+O tratamento com uso de laser intensifica a recuperação das áreas manchadas e o branqueamento dos dentes como um todo. O cirurgião-dentista utiliza um gel clareador que possui a formulação ácida capaz que quebrar as partículas de pigmento encontradas nos dentes amarelados. E, para potencializar os resultados clínicos a laser, indica produtos para o paciente utilizar em casa sob supervisão. 
 
 ## Dicas de manutenção em casa
 

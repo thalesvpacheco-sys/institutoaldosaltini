@@ -9,13 +9,7 @@ imagem: ../../assets/blog/precisa-desgastar-o-dente-para-colocar-as-lentes-enten
 
 Com a popularização das lentes de contato dental surgiu uma grande preocupação: o desgaste dos dentes. A pergunta “Vou ficar banguela?” acabou, portanto, se tornando recorrente nos consultórios odontológicos. A verdade é que ainda há muita confusão entre as formas de tratamento. Anteriormente aqui no site falamos sobre as [**diferenças entre porcelanas e lentes de contato**](/faceta-de-porcelana-ou-lente-de-contato-dental-descubra-qual-a-diferenca/). Pois bem, as características que as diferem impactam diretamente na preparação dos dentes para a cimentação. 
 
-A [**cimentação**](/cimentacao-das-lentes-de-contato-dental/) das lentes de contato dental, por exemplo, pode ocorrer em até 48 horas aqui no Instituto Aldo Saltini. E as peças costumam ter 0,2 – 0,5mm de espessura. Ou seja, são finas e, consequentemente, não exigem um grande desgaste para implantação. Entretanto, as facetas costumam ser mais grossas, com até 0,7mm. Logo, ocupam um espaço maior no processo de “encapar” o dente. 
-
-## Casos famosos
-
-Parte da insegurança em fazer essa transformação se deve aos casos famosos como o do Kevinho e da cantora sertaneja Simaria. Ambos artistas sofreram com a falta de técnica dos profissionais que realizaram o trabalho. Imagens dos efeitos desse procedimento são facilmente encontradas na internet e causam um verdadeiro espanto. 
-
-Kevinho teve muito desgaste dos dentes e a Simaria alega ter perdido parte dos dentes. Embora tenham vindo à público ressaltar que o ocorrido foi excepcional e devido a inabilidade do profissional, permaneceu no imaginário de muitas pessoas a ligação entre as lentes de contato dentais com um dente extremamente afetado. 
+A [**cimentação**](/cimentacao-das-lentes-de-contato-dental/) das lentes de contato dental, por exemplo, pode ocorrer, em casos selecionados, em até 48 horas aqui no Instituto Aldo Saltini. E as peças costumam ter 0,2 – 0,5mm de espessura. Ou seja, são finas e, consequentemente, não exigem um grande desgaste para implantação. Entretanto, as facetas costumam ser mais grossas, com até 0,7mm. Logo, ocupam um espaço maior no processo de “encapar” o dente. 
 
 ## Desgaste dos dentes
 

@@ -27,4 +27,4 @@ Além de retirar a polpa infeccionada, o profissional desinfecta toda a região 
 
 Quando o tratamento de canal é concluído algumas cautelas são indicadas para não prejudicar o resultado final. A alimentação é uma delas. Ao contrário do que algumas pessoas defendem, é permitido sim se alimentar logo depois de fazer um canal. Entretanto, recomenda-se a ingestão de alimentos pastosos ou líquidos, conforme indicação do dentista. Concluída a restauração ou colocação da coroa, a alimentação já pode voltar ao normal. 
 
-Embora a raiz do dente esteja “morta”, ele ainda pode ter cárie. Portanto, a higienização bucal deve ser redobrada. Utilize o fio dental com regularidade e escove os dentes – e a língua – após cada refeição. Dessa forma, você conseguirá garantir a saúde do seu sorriso por completo.
+Embora a raiz do dente esteja “morta”, ele ainda pode ter cárie. Portanto, a higienização bucal deve ser redobrada. Utilize o fio dental com regularidade e escove os dentes – e a língua – após cada refeição. Dessa forma, você cuida da saúde do seu sorriso por completo.

@@ -14,7 +14,8 @@ interface Props {
 }
 
 const { src, alt, sizes, widths, prioridade = false, posicao } = Astro.props;
-// glob preguiçoso: só as imagens realmente usadas entram no build
+// O build empacota TODA imagem que casa com este glob, usada ou não: em src/assets/imagens só fica o que está no ar.
+// Fotos guardadas para depois (equipe sem registro, banners de áreas sem copy) ficam em src/assets/acervo.
 const imagens = import.meta.glob<{ default: ImageMetadata }>('/src/assets/imagens/*.{jpg,jpeg,png}');
 const carregar = imagens[`/src/assets/imagens/${src}`];
 if (!carregar) throw new Error(`Imagem não encontrada: ${src}`);

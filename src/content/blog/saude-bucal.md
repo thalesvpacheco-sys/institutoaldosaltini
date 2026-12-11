@@ -23,7 +23,7 @@ Uma escova de dentes tem prazo de validade. Existe um consenso entre os profissi
 
 ## 4 – Cuide da saúde mental
 
-O [**estresse pode prejudicar a saúde bucal**](/estresse-pode-prejudicar-a-saude-bucal/) de diversas maneiras. Dentre os efeitos mais diretos do adoecimento mental está a formação de aftas, sensação de boca seca e, principalmente, bruxismo. Ao longo da pandemia da Covid-19 os números de pessoas diagnosticadas com bruxismo chegaram a cerca de 40% da população. Essa tensão e movimento inconsciente de “ranger os dentes” pode causar desgaste, dor e ruptura do esmalte e estrutura dental. 
+O [**estresse pode prejudicar a saúde bucal**](/estresse-pode-prejudicar-a-saude-bucal/) de diversas maneiras. Dentre os efeitos mais diretos do adoecimento mental está a formação de aftas, sensação de boca seca e, principalmente, bruxismo. Essa tensão e movimento inconsciente de “ranger os dentes” pode causar desgaste, dor e ruptura do esmalte e estrutura dental. 
 
 ## 5 – Uso responsável de produtos com flúor
 
@@ -49,4 +49,4 @@ Além das gengivas e dentes, é preciso manter uma rotina de higiene que cuide d
 
 Parece bobo, mas diante dos casos de fraturas nos dentes pelo uso indevido da dentição justifica a menção. Nesse sentido, sempre que surgir o ímpeto de utilizar os dentes para abrir embalagens ou quebrar algo, repense e utilize as ferramentas adequadas para o trabalho como, por exemplo, tesouras e facas. 
 
-No Instituto Aldo Saltini você encontra profissionais multidisciplinares e habilitados a desenvolver um completo cuidado com a sua saúde, as avaliações são gratuitas. Saiba mais informações sobre os serviços pelo nosso [**site**](/).
+No Instituto Aldo Saltini você encontra profissionais multidisciplinares e habilitados a desenvolver um completo cuidado com a sua saúde. Saiba mais informações sobre os serviços pelo nosso [**site**](/).

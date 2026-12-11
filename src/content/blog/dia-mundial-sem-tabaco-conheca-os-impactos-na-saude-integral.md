@@ -11,7 +11,7 @@ imagem: ../../assets/blog/dia-mundial-sem-tabaco-conheca-os-impactos-na-saude-in
 
 ## Desvendando o tabagismo
 
-O tabagismo, há muito tempo reconhecido como uma das principais causas evitáveis de morte em todo o mundo, continua a desempenhar um papel dominante em nossa saúde global. Apesar dos esforços incessantes para reduzir seu consumo, as estatísticas persistem em revelar uma realidade alarmante. No Brasil, mais de 160 mil mortes anuais são atribuídas ao uso de tabaco, representando uma média assustadora de mais de 440 mortes diárias. Enquanto testemunhamos uma queda notável no consumo de tabaco desde 2010, com uma redução de cerca de 35% no último ano, o tabagismo permanece como um desafio iminente à saúde pública.
+O tabagismo, há muito tempo reconhecido como uma das principais causas evitáveis de morte em todo o mundo, continua a desempenhar um papel dominante em nossa saúde global. Apesar dos esforços incessantes para reduzir seu consumo, as estatísticas persistem em revelar uma realidade alarmante. No Brasil, mais de 160 mil mortes anuais são atribuídas ao uso de tabaco, representando uma média assustadora de mais de 440 mortes diárias. Mesmo com a queda no consumo de tabaco desde 2010, o tabagismo permanece como um desafio iminente à saúde pública.
 
 ## Tabagismo e os impactos profundos na saúde bucal
 

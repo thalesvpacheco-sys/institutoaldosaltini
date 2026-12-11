@@ -7,7 +7,7 @@ categorias: ["Invisalign","Ortodontia"]
 imagem: ../../assets/blog/tratamento-com-invisalign.jpg
 ---
 
-O **Invisalign** surgiu como uma maneira moderna e eficiente de corrigir problemas na dentição. Por ser um dos pioneiros no segmento de alinhadores invisíveis, se tornou referência no mercado odontológico devido aos resultados surpreendentes que entrega. O fator da praticidade, sem dúvidas, acaba sendo decisivo para quem está em busca de maneiras modernas, rápidas e eficientes de transformar o sorriso. 
+O **Invisalign** surgiu como uma maneira moderna e eficiente de corrigir problemas na dentição. Por ser um dos pioneiros no segmento de alinhadores invisíveis, se tornou conhecido no mercado odontológico. O fator da praticidade, sem dúvidas, acaba sendo decisivo para quem está em busca de maneiras modernas, rápidas e eficientes de transformar o sorriso. 
 
 De maneira geral, o tratamento é simples e os primeiros resultados aparecem em poucas semanas. No entanto, essa não é a única vantagem. O tratamento permite uma previsibilidade maior do resultado final, visto que os alinhadores dão uma visão mais nítida do andamento do tratamento. Além disso, é mais confortável, porque é removível e menos invasivo, sobretudo quando comparado com os meios mais tradicionais. Falamos sobre [**outros benefícios**](/descubra-como-transformar-o-seu-sorriso-com-alinhadores-invisiveis/) neste texto. 
 
