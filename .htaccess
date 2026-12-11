@@ -1,0 +1,42 @@
+# Instituto Aldo Saltini · site estático (Astro) na Hostinger
+
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+# O deploy por Git deixa a pasta .git dentro da public_html: nunca servir.
+RedirectMatch 404 /\.git
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # HTTPS e domínio sem www
+  RewriteCond %{HTTPS} off [OR]
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteRule ^ https://institutoaldosaltini.com.br%{REQUEST_URI} [L,R=301]
+
+  # 301 das páginas do WordPress antigo (lido em 10/12/2026). O novo site tem poucas páginas,
+  # então cada URL vai para a página equivalente.
+  # /contato/ e /o-instituto-aldo-saltini/ mantêm o endereço (páginas novas, sem redirecionar).
+  RewriteRule ^(odontologia|servicos-odontologicos-goiania)/?$ /tratamentos/ [R=301,L]
+  # medicina, estética e loja saem do ar: vão para a home; categorias do blog vão para /blog/
+  RewriteRule ^(medicina|estetica|loja|carrinho|finalizar-compra|minha-conta|instituto-aldo-saltini-odontologia-saude-e-estetica)(/.*)?$ / [R=301,L]
+  RewriteRule ^category/ /blog/ [R=301,L]
+  RewriteRule ^tag/ /blog/ [R=301,L]
+  RewriteRule ^blog/page/ /blog/ [R=301,L]
+  # Artigos retirados em 11/12/2026 (botox, peeling e fios: serviços fora da odontologia).
+  RewriteRule ^(conheca-os-melhores-tratamentos-com-botox-da-atualidade|cuidados-indispensaveis-no-pos-peeling|fios-de-sustentacao-entenda-como-funciona-esse-procedimento)/?$ /blog/ [R=301,L]
+  # Os outros 51 artigos do blog antigo foram migrados e mantêm o endereço /<nome>/.
+</IfModule>
+
+# Só os arquivos com hash no nome (/_astro/) ficam em cache por 1 ano; favicon e og.jpg não
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|avif|webp|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
