@@ -1,7 +1,8 @@
 # A cada push na main: gera o site estático e publica o conteúdo de dist/
-# no branch "deploy". A Hostinger (hPanel > Avançado > Git) puxa esse branch
+# no branch "deploy". Na HostGator (cPanel > Git Version Control) esse branch fica
+# clonado em ~/repositories/institutoaldosaltini e o .cpanel.yml copia o site
 # para a public_html. O branch deploy é gerado: não edite à mão.
-name: Build para a Hostinger
+name: Build para a hospedagem
 
 on:
   push:
@@ -29,12 +30,29 @@ jobs:
       - run: npm ci
       - run: npm run build
 
+      # Cada build vira um commit novo em cima do anterior (sem push -f), para o
+      # "Update from Remote" do cPanel conseguir puxar com um git pull simples.
       - name: Publicar dist/ no branch deploy
+        env:
+          REMOTO: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
         run: |
-          cd dist
-          git init -q -b deploy
+          git clone -q --depth 1 --branch deploy "$REMOTO" publicar
+          find publicar -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a dist/. publicar/
+          # Instrução de deploy do cPanel (Git Version Control > Deploy HEAD Commit).
+          # O repositório fica fora da public_html; o deploy só COPIA por cima, sem apagar,
+          # porque a public_html também guarda as pastas dos outros sites da conta.
+          cat > publicar/.cpanel.yml <<'YML'
+          ---
+          deployment:
+            tasks:
+              - export DEPLOYPATH=$HOME/public_html
+              - /bin/find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .cpanel.yml -exec /bin/cp -R {} $DEPLOYPATH/ \;
+          YML
+          cd publicar
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
+          if git diff --cached --quiet; then echo "Nada mudou no build."; exit 0; fi
           git commit -q -m "Build de ${GITHUB_SHA::7}"
-          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" deploy
+          git push -q origin deploy

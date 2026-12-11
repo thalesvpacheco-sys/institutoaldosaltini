@@ -4,7 +4,7 @@ Cliente da Grifo. Clínica odontológica em Goiânia e Aparecida de Goiânia. O 
 Briefing completo: `PROMPT.md`. Copy do cliente: `docs/copy-novo-site.docx` (transcrita em `src/data/copy.ts`). Os dois ficam fora do git: o repositório é público.
 
 ## Stack
-- Astro 7 + TypeScript, saída 100% estática (`build.format: 'directory'`, `trailingSlash: 'always'`) para a Hostinger (LiteSpeed, lê `.htaccess`).
+- Astro 7 + TypeScript, saída 100% estática (`build.format: 'directory'`, `trailingSlash: 'always'`) para a HostGator (cPanel, Apache, lê `.htaccess`).
 - CSS puro com variáveis (`src/styles/site.css`, tudo num arquivo). Sem framework de CSS.
 - Movimento: GSAP + ScrollTrigger + Lenis, pelo npm (nada de CDN). `src/scripts/base.ts` (menu e cabeçalho, sempre) só baixa `movimento.ts` no desktop sem "reduzir movimento". No celular não há GSAP: o CSS entrega o estado final.
 - Fonte única: Manrope (variável, @fontsource-variable). Nada de Google Fonts (LGPD e velocidade).
@@ -15,10 +15,10 @@ Briefing completo: `PROMPT.md`. Copy do cliente: `docs/copy-novo-site.docx` (tra
 - `npm run build`: build de produção em `dist/`.
 - `npm run build:artefato`: prévia para o claude.ai em `dist-artefato/` (só WebP, pasta `assets/`, caminhos relativos e arquivos sem uso removidos). Publicar com `publish_files` no artefato `e159653d-d29d-4d51-98c0-ab90dd2a499f`.
 
-## Deploy (Hostinger via Git)
+## Deploy (HostGator via Git)
 - Repositório: github.com/thalesvpacheco-sys/institutoaldosaltini (público). Código na `main`.
 - `.github/workflows/deploy.yml`: a cada push na `main` roda `npm run build` e publica o conteúdo de `dist/` no branch `deploy` (gerado, não editar).
-- Na Hostinger (hPanel > Avançado > Git): repositório HTTPS acima, branch `deploy`, pasta `public_html` vazia; ativar o deploy automático com o webhook no GitHub.
+- Na HostGator (cPanel > Git Version Control): o repositório fica clonado direto na `public_html`, com a branch `deploy`. Para atualizar o site: push na `main`, esperar o Action terminar, e no cPanel Manage > Pull or Deploy > Update from Remote. O workflow empilha um commit por build no `deploy` (sem push -f) para o pull do cPanel funcionar. O WordPress antigo foi movido para uma pasta de backup fora da `public_html`; o banco dele não foi apagado.
 - `public/.htaccess`: 404, HTTPS sem www, bloqueio da pasta `.git`, cache. Os 301 do site antigo entram nele antes do lançamento.
 
 ## Estrutura
