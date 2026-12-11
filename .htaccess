@@ -1,14 +1,26 @@
-# Instituto Aldo Saltini · site estático (Astro) na Hostinger
+# Instituto Aldo Saltini · site estático (Astro) na HostGator (cPanel, Apache)
+#
+# ATENÇÃO: esta public_html também guarda as pastas de outros sites da conta
+# (spabeautysalt.com.br, saltcafebistro.com.br...), e o .htaccess da raiz vale
+# para as subpastas. Por isso tudo aqui é limitado ao domínio do Instituto,
+# e o DirectoryIndex mantém o index.php para os WordPress dos outros sites.
 
 Options -Indexes
-DirectoryIndex index.html
-ErrorDocument 404 /404.html
+DirectoryIndex index.html index.php
 
-# O deploy por Git deixa a pasta .git dentro da public_html: nunca servir.
+# Nunca servir pastas de controle de versão.
 RedirectMatch 404 /\.git
+
+<If "%{HTTP_HOST} =~ /^(www\.)?institutoaldosaltini\.com\.br$/i">
+  ErrorDocument 404 /404.html
+</If>
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
+  # Outros domínios da conta: nenhuma regra daqui se aplica a eles.
+  RewriteCond %{HTTP_HOST} !^(www\.)?institutoaldosaltini\.com\.br$ [NC]
+  RewriteRule ^ - [L]
 
   # HTTPS e domínio sem www
   RewriteCond %{HTTPS} off [OR]
@@ -29,14 +41,17 @@ RedirectMatch 404 /\.git
   # Os outros 51 artigos do blog antigo foram migrados e mantêm o endereço /<nome>/.
 </IfModule>
 
-# Só os arquivos com hash no nome (/_astro/) ficam em cache por 1 ano; favicon e og.jpg não
+# Cache e cabeçalhos só no Instituto. Só os arquivos com hash no nome (/_astro/)
+# ficam em cache por 1 ano; favicon e og.jpg não.
 <IfModule mod_headers.c>
-  <FilesMatch "\.(css|js|avif|webp|woff2)$">
+  <If "%{HTTP_HOST} =~ /^(www\.)?institutoaldosaltini\.com\.br$/i && %{REQUEST_URI} =~ m#^/_astro/#">
     Header set Cache-Control "public, max-age=31536000, immutable"
-  </FilesMatch>
-  <FilesMatch "\.html$">
+  </If>
+  <ElseIf "%{HTTP_HOST} =~ /^(www\.)?institutoaldosaltini\.com\.br$/i && %{REQUEST_URI} =~ m#(/|\.html)$#">
     Header set Cache-Control "no-cache"
-  </FilesMatch>
-  Header always set X-Content-Type-Options "nosniff"
-  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  </ElseIf>
+  <If "%{HTTP_HOST} =~ /^(www\.)?institutoaldosaltini\.com\.br$/i">
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  </If>
 </IfModule>
