@@ -19,7 +19,7 @@ Casos como esse associaram no imaginário do público as lentes de contato com a
 
 Alguns estudiosos apontam que as primeiras lentes de contato surgiram nos Estados Unidos por volta de 1985. Porém, a tecnologia da época não era avançada o suficiente para que o tratamento fosse, de fato, vantajoso. Com isso, apenas na década seguinte, em 1990, os laboratórios começaram a estudar outras formas de transformar sorrisos. 
 
-Em resumo, por ser um procedimento recente, ainda mais quando comparado a outros cuidados da Odontologia, exige muito estudo e tecnologia de ponta. Em razão disso, o cirurgião-dentista Dr. Aldo Saltini (CRO-GO: 6655) montou no Instituto Aldo Saltini um laboratório de última geração para fabricação própria de lentes. 
+Em resumo, por ser um procedimento recente, ainda mais quando comparado a outros cuidados da Odontologia, exige muito estudo e tecnologia de ponta. Em razão disso, o cirurgião-dentista Dr. Aldo Saltini (CRO-GO 6.655) montou no Instituto Aldo Saltini um laboratório de última geração para fabricação própria de lentes. 
 
 ## Como funciona
 

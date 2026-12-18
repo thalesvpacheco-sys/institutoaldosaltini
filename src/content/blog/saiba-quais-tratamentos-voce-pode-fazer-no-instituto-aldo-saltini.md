@@ -7,7 +7,7 @@ categorias: ["Procedimentos"]
 imagem: ../../assets/blog/saiba-quais-tratamentos-voce-pode-fazer-no-instituto-aldo-saltini.jpg
 ---
 
-O Instituto Aldo Saltini é um centro especializado em tratamentos odontológicos, estéticos e de saúde por completo. Criado pelo cirurgião-dentista Dr. Aldo Saltini (CRO-GO 6655), o espaço de autocuidado traz em sua trajetória a busca incessante por equipamentos de última geração e procedimentos atualizados, com foco em função e estética. 
+O Instituto Aldo Saltini é um centro especializado em tratamentos odontológicos, estéticos e de saúde por completo. Criado pelo cirurgião-dentista Dr. Aldo Saltini (CRO-GO 6.655), o espaço de autocuidado traz em sua trajetória a busca incessante por equipamentos de última geração e procedimentos atualizados, com foco em função e estética. 
 
 O Dr. Aldo Saltini utiliza a tecnologia e-max nas peças e tratamentos de consultório. Nada mais coerente, portanto, do que a sua clínica expandir e ser o ponto de encontro de um laboratório de última geração e espaços de tratamento estéticos para corpo e face. 
 

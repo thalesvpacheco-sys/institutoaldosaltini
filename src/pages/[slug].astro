@@ -14,6 +14,7 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const { post } = Astro.props;
+const previa = !!process.env.PREVIEW_ARTEFATO; // prévia do artefato: só WebP, um tamanho
 const d = post.data;
 const { Content } = await render(post);
 const fmt = (x: Date) => x.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -21,7 +22,7 @@ const iso = (x: Date) => x.toISOString().slice(0, 10);
 const palavras = (post.body ?? '').split(/\s+/).length;
 const minutos = Math.max(1, Math.round(palavras / 200));
 
-const og = d.imagem ? await getImage({ src: d.imagem, width: 1200, height: 630, fit: 'cover', format: 'jpg' }) : undefined;
+const og = d.imagem && !previa ? await getImage({ src: d.imagem, width: 1200, height: 630, fit: 'cover', format: 'jpg' }) : undefined;
 
 const todos = (await getCollection('blog')).filter((p) => p.id !== post.id);
 const afins = todos
@@ -76,7 +77,7 @@ const ld = [{
   {d.imagem && (
     <div class="g6 pt-img">
       <div class="fr">
-        <Picture src={d.imagem} alt="" widths={[768, 1200, 1600]} sizes="(max-width: 900px) 100vw, 1200px" formats={['avif', 'webp']} fallbackFormat="jpg" loading="eager" fetchpriority="high" />
+        <Picture src={d.imagem} alt="" widths={previa ? [1200] : [768, 1200, 1600]} sizes="(max-width: 900px) 100vw, 1200px" formats={previa ? ['webp'] : ['avif', 'webp']} fallbackFormat={previa ? 'webp' : 'jpg'} loading="eager" fetchpriority="high" />
       </div>
     </div>
   )}

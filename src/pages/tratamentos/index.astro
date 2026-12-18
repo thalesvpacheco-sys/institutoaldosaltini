@@ -25,7 +25,7 @@ const ld = [{
   trilha={trilha}
   ld={ld}
 >
-  <PageHead trilha={trilha} rotulo="Tratamentos" titulo={TRATAMENTOS.titulo} lead={TRATAMENTOS.intro} />
+  <PageHead trilha={trilha} rotulo="O que fazemos de melhor" titulo={TRATAMENTOS.titulo} lead={TRATAMENTOS.intro} />
 
   <section class="g6 sec" aria-labelledby="lista-tit">
     <div class="sec-t" style="grid-column:1/7;max-width:32ch"><h2 id="lista-tit" class="d d-m">{TRATAMENTOS.listaTitulo}</h2></div>
@@ -34,7 +34,7 @@ const ld = [{
         <li id={t.id} class="rv">
           <span class="n">{String(i + 1).padStart(2, '0')}</span>
           <h3 class="d">{t.nome}</h3>
-          <a class="lk" href={whats(`Olá! Gostaria de saber mais sobre ${t.nome.toLowerCase()}.`)} target="_blank" rel="noopener">Falar sobre este tratamento</a>
+          <a class="lk" href={whats(`Olá! Vi o site e gostaria de saber mais sobre ${t.nome.toLowerCase()}.`)} target="_blank" rel="noopener">Falar sobre este tratamento</a>
         </li>
       ))}
     </ol>

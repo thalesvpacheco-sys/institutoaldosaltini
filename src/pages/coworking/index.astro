@@ -21,11 +21,10 @@ const ld = [{
   trilha={trilha}
   ld={ld}
 >
-  <PageHead trilha={trilha} rotulo={COWORKING.rotulo} titulo={COWORKING.titulo} lead={COWORKING.texto[0]} />
+  <PageHead trilha={trilha} titulo={COWORKING.titulo} lead={COWORKING.texto[0]} />
 
   <section class="g6 sec" aria-label="Como funciona">
-    <div class="sec-t"><p class="k">Co-Working Salt</p></div>
-    <div class="sec-c rv"><p class="p">{COWORKING.texto[1]}</p></div>
+    <p class="dest rv">{COWORKING.texto[1]}</p>
   </section>
 
   <section class="g6 sec-e" aria-labelledby="mod-tit">
@@ -40,5 +39,5 @@ const ld = [{
     <div class="sec-c"><p class="p rv">{COWORKING.estrutura}</p></div>
   </section>
 
-  <CtaFinal titulo={COWORKING.conversaTitulo} texto={COWORKING.conversa} botao={COWORKING.cta} msg="Olá! Tenho interesse em alugar um espaço no Co-Working Salt." />
+  <CtaFinal titulo={COWORKING.conversaTitulo} texto={COWORKING.conversa} botao={COWORKING.cta} msg="Olá! Vi o site e tenho interesse em alugar um espaço no Co-Working Salt." />
 </Base>

@@ -47,7 +47,8 @@ button { font: inherit; color: inherit; }
 .bt.cl { background: transparent; color: var(--papel); border-color: var(--papel); }
 .bt.cl:hover { background: var(--papel); color: var(--carvao); }
 .lk { display: inline-block; font: 500 11.5px/1 var(--ft); letter-spacing: 0.18em; text-transform: uppercase; padding-bottom: 8px; border-bottom: 1px solid currentColor; }
-.mk { overflow: hidden; display: block; }
+/* Máscara da entrada do H1: folga embaixo para não cortar as descendentes (g, p). */
+.mk { overflow: hidden; display: block; padding-bottom: 0.14em; margin-bottom: -0.14em; }
 .mk > span { display: block; }
 .fr { position: relative; overflow: hidden; background: #e9e2d6; }
 .fr img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -111,7 +112,7 @@ button { font: inherit; color: inherit; }
 .step dl div { padding: 16px 0; border-top: 1px solid var(--linha); }
 .step dt { font: 400 20px/1.3 var(--ft); letter-spacing: -0.01em; }
 .step dd { margin: 4px 0 0; font-size: 15px; color: var(--grafite); }
-.step .lk { justify-self: start; }
+.step .lk, .step .bt { justify-self: start; }
 
 /* tratamentos */
 .trat { background: var(--carvao); color: var(--papel); padding-block: 128px; }
@@ -262,6 +263,8 @@ button { font: inherit; color: inherit; }
 .sec-c { grid-column: 3 / 7; display: grid; gap: 24px; align-content: start; }
 .sec-c p { max-width: 62ch; }
 .sec-f { grid-column: 1 / 7; }
+/* parágrafo de destaque, sem rótulo (co-working) */
+.dest { grid-column: 1 / 6; font: 300 clamp(22px, 2.3vw, 32px)/1.45 var(--ft); letter-spacing: -0.01em; color: var(--carvao); max-width: 40ch; }
 .nota { grid-column: 1 / 7; font-size: 14px; color: var(--grafite); max-width: 60ch; }
 
 /* lista de tratamentos */
@@ -304,11 +307,15 @@ button { font: inherit; color: inherit; }
 .cn ul { display: grid; gap: 6px; }
 .cn a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
-/* chamada final */
-.cta-f { padding-block: 112px; }
-.cta-t { grid-column: 1 / 4; display: grid; gap: 20px; align-content: start; }
-.cta-d { grid-column: 4 / 7; display: grid; gap: 28px; justify-items: start; align-content: start; padding-top: 36px; }
-.cta-d p { max-width: 44ch; }
+/* chamada final: fundo areia, para não emendar com a seção escura de cima nem com o rodapé.
+   Texto e botão alinhados pela base do título. Depois de uma seção areia, volta ao papel com fio. */
+.cta-f { padding-block: 128px; background: var(--areia); }
+.cta-f .g6 { row-gap: 32px; }
+.sec-e + .cta-f { background: var(--papel); border-top: 1px solid var(--linha); }
+.cta-t { grid-column: 1 / 4; display: grid; gap: 20px; align-content: end; }
+.cta-t h2 { font-size: clamp(34px, 3.8vw, 52px); max-width: 14ch; }
+.cta-d { grid-column: 5 / 7; display: grid; gap: 24px; justify-items: start; align-content: end; }
+.cta-d .p { max-width: 40ch; color: var(--carvao); font-size: 17px; }
 
 /* revelação ao rolar, só em navegadores com scroll-driven animations; sem suporte, aparece direto */
 @supports (animation-timeline: view()) {
@@ -331,6 +338,7 @@ button { font: inherit; color: inherit; }
   .fl { grid-template-columns: 1fr; }
   .un, .cn { grid-column: 1 / -1; }
   .cta-d { padding-top: 0; }
+  .bt { height: auto; min-height: 52px; padding-block: 15px; line-height: 1.5; text-align: center; }
 }
 
 /* ===== blog ===== */

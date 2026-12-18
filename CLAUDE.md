@@ -13,7 +13,7 @@ Briefing completo: `PROMPT.md`. Copy do cliente: `docs/copy-novo-site.docx` (tra
 ## Comandos
 - `npm run dev`: servidor local.
 - `npm run build`: build de produção em `dist/`.
-- `npm run build:artefato`: prévia para o claude.ai em `dist-artefato/` (só WebP, pasta `assets/`, caminhos relativos e arquivos sem uso removidos). Publicar com `publish_files` no artefato `e159653d-d29d-4d51-98c0-ab90dd2a499f`.
+- `npm run build:artefato`: prévia para o claude.ai em `dist-artefato/` (só WebP e um tamanho por foto do blog, sem og:image por post, pasta `assets/`, caminhos relativos e arquivos sem uso removidos; cerca de 217 arquivos, cabe num `publish_files` com `mode: replace`). Publicar com `publish_files` no artefato `e159653d-d29d-4d51-98c0-ab90dd2a499f`.
 
 ## Deploy (HostGator via Git)
 - Repositório: github.com/thalesvpacheco-sys/institutoaldosaltini (público). Código na `main`.
@@ -47,7 +47,8 @@ Briefing completo: `PROMPT.md`. Copy do cliente: `docs/copy-novo-site.docx` (tra
 - Direção visual (revisão do Nalbert, 10/12): alto padrão, cantos retos, grade de 6 colunas, respiro de 128–160 px, nada colado nas bordas, Manrope Light. Paleta: papel #FAF7F2, areia #F0EAE0, carvão #1C1C1C, grafite #5D5D5D, cobre #9A4519 (rótulos em fundo claro), ouro #EBBD3E (só em fundo escuro).
 - Páginas internas: só usam texto do cliente (`copy.ts`). Não existem páginas por tratamento porque não há copy (ver "Pendências"). Revelação ao rolar em CSS puro (`.rv`, scroll-driven animations).
 - Home: cabeçalho que entra animado e estreita ao rolar; hero tipográfico com faixa panorâmica que abre ao rolar (pin); manifesto com palavras que acendem; números; história em 3 passos com foto fixa que troca; tratamentos numerados (cada linha abre o WhatsApp com a mensagem pronta); equipe; co-working; banner de respiro; contato; rodapé.
-- Formulário: não há. Todos os CTAs abrem o WhatsApp (sem servidor, nada é guardado, sem cookies nem analytics por enquanto).
+- Formulário: não há. Todos os CTAs abrem o WhatsApp (sem servidor, nada é guardado, sem cookies nem analytics por enquanto). Toda mensagem pronta começa com "Olá! Vi o site e..." para o cliente identificar a origem do lead (pedido do cliente, 18/12).
+- Revisão do cliente (18/12/2026, PDF): CRO sempre com ponto (CRO-GO 6.655); rótulo laranja do topo das internas nunca repete a trilha (sai em contato, co-working e blog; tratamentos usa "O que fazemos de melhor"); "Odontologia de alto nível" no lugar de "Uma nova experiência em odontologia"; "em todas as etapas" no lugar de "em cada detalhe" (menos no H1 da home); "Conheça nossos profissionais"; rodapé com ano mínimo 2027. Posts sem imagem receberam fotos de banco do acervo (recepção e consultório).
 - Horário: seg a sex 8h–18h, sáb e dom fechado, só da unidade Goiânia (ficha do Google, Ed. Santorini, passada pelo Thales em 10/12). Aparecida: não informado, não aparece.
 - Equipe no ar: só Dr. Aldo, Dra. Camilla e Dra. Kallita (nome + função + CRO). Raquel Fróes, Vitória (CRN) e Adriana ficam fora até haver dados.
 - 301 (em `public/.htaccess`): /contato/ e /o-instituto-aldo-saltini/ mantêm o endereço; /odontologia/ e /servicos-odontologicos-goiania/ → /tratamentos/; medicina, estética e loja → home; /category/*, /tag/* e /blog/page/* → /blog/. Conferido contra o wp-sitemap do site antigo (199 URLs) em 11/12/2026: todas cobertas. Os artigos do blog mantêm o endereço.
@@ -64,4 +65,4 @@ Briefing completo: `PROMPT.md`. Copy do cliente: `docs/copy-novo-site.docx` (tra
 ## Dados do cliente (site atual, lido em 04/12/2026)
 - WhatsApp (62) 98243-0770 · Tel. (62) 3097-4440 / 3097-4441 / 98334-1221 · contato@institutoaldosaltini.com.br
 - Goiânia: Ed. Santorini, Av. T-13, 711, St. Bueno, 74230-050 · Aparecida: Ed. Manhattan, Av. Rio Verde, s/n, Qd. 3B, S. 36, Cidade Empresarial, 74934-620
-- Instagram @aldosaltini · Facebook /institutoaldosaltini
+- Instagram @gruposaltini (corrigido pelo cliente em 18/12/2026; o link no site não mostra o @) · Facebook /institutoaldosaltini

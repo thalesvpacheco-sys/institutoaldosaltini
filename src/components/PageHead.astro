@@ -1,6 +1,6 @@
 ---
-// Topo das páginas internas: trilha de navegação, rótulo, H1 (um por página) e texto de apoio.
-interface Props { trilha: { nome: string; href: string }[]; rotulo: string; titulo: string; lead?: string }
+// Topo das páginas internas: trilha de navegação, rótulo (opcional, nunca repetindo a trilha), H1 (um por página) e texto de apoio.
+interface Props { trilha: { nome: string; href: string }[]; rotulo?: string; titulo: string; lead?: string }
 const { trilha, rotulo, titulo, lead } = Astro.props;
 ---
 <header class="g6 ph">
@@ -13,7 +13,7 @@ const { trilha, rotulo, titulo, lead } = Astro.props;
         ))}
       </ol>
     </nav>
-    <p class="k">{rotulo}</p>
+    {rotulo && <p class="k">{rotulo}</p>}
     <h1 class="d">{titulo}</h1>
     {lead && <p class="p ph-lead">{lead}</p>}
   </div>

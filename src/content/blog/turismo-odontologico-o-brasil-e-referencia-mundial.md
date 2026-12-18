@@ -4,6 +4,7 @@ descricao: "O Turismo Odontológico no Brasil tem ganhado destaque internacional
 data: 2023-10-13
 atualizado: 2023-10-13
 categorias: ["Estética","Lente de contato dental","Odontologia"]
+imagem: ../../assets/blog/turismo-odontologico-o-brasil-e-referencia-mundial.jpg
 ---
 
 O Turismo Odontológico no Brasil tem ganhado destaque internacional como uma opção atrativa para aqueles que desejam obter **tratamentos odontológicos** de alta qualidade a preços acessíveis.

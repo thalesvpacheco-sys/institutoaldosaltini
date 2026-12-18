@@ -27,7 +27,7 @@ const links = Array.from({ length: page.lastPage }, (_, i) => ({ n: i + 1, href:
   {page.url.prev && <link slot="head" rel="prev" href={new URL(page.url.prev, SITE.url).href} />}
   {page.url.next && <link slot="head" rel="next" href={new URL(page.url.next, SITE.url).href} />}
 
-  <PageHead trilha={trilha} rotulo="Blog" titulo="Blog do Instituto Aldo Saltini" lead="Artigos sobre saúde bucal e tratamentos odontológicos." />
+  <PageHead trilha={trilha} titulo="Blog do Instituto Aldo Saltini" lead="Artigos sobre saúde bucal e tratamentos odontológicos." />
 
   <section class="g6 sec bl" aria-label="Artigos">
     <div class="bl-g">

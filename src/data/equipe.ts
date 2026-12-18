@@ -5,7 +5,7 @@
 export type Membro = { nome: string; funcao: string; registro: string; foto: string };
 
 export const EQUIPE: Membro[] = [
-  { nome: 'Dr. Aldo Saltini', funcao: 'Cirurgião-dentista', registro: 'CRO-GO 6655', foto: 'aldo-saltini.jpg' },
+  { nome: 'Dr. Aldo Saltini', funcao: 'Cirurgião-dentista', registro: 'CRO-GO 6.655', foto: 'aldo-saltini.jpg' },
   { nome: 'Dra. Camilla Pina Rocha', funcao: 'Cirurgiã-dentista', registro: 'CRO-GO 17.895', foto: 'camilla-pina.jpg' },
   { nome: 'Dra. Kallita Ferreira', funcao: 'Endodontista', registro: 'CRO-GO 14.873', foto: 'kallita-ferreira.jpg' },
 ];

@@ -1,7 +1,7 @@
 ---
 import Logo from './Logo.astro';
 import { SITE, CONTATO, UNIDADES, NAV, whats } from '../data/site';
-const ano = new Date().getFullYear();
+const ano = Math.max(new Date().getFullYear(), 2027);
 const h = CONTATO.horario;
 ---
 <footer class="ft">
@@ -35,7 +35,7 @@ const h = CONTATO.horario;
         </p>
       </div>
       <div><h2>E-mail</h2><p><a href={`mailto:${CONTATO.email}`}>{CONTATO.email}</a></p></div>
-      <div><h2>Redes</h2><p><a href={CONTATO.redes.instagram} target="_blank" rel="noopener">Instagram @aldosaltini</a><br /><a href={CONTATO.redes.facebook} target="_blank" rel="noopener">Facebook</a></p></div>
+      <div><h2>Redes</h2><p><a href={CONTATO.redes.instagram} target="_blank" rel="noopener">Instagram</a><br /><a href={CONTATO.redes.facebook} target="_blank" rel="noopener">Facebook</a></p></div>
       <div><h2>Horário · {h.unidade}</h2><p>{h.texto}<br />{h.fechado}</p></div>
     </div>
     <div class="ft-b">

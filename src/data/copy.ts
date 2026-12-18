@@ -1,10 +1,12 @@
 // Copy do cliente, transcrita sem alterações de docs/copy-novo-site.docx.
 // Não invente texto aqui. O que não vier do cliente fica fora do site.
+// Revisão do cliente em 18/12/2026 (PDF de ajustes): títulos sem repetir "experiência", "em todas as etapas",
+// "Conheça nossos profissionais", público do co-working e CRO com ponto (6.655).
 
 export const HOME = {
   titulo: 'Odontologia digital e cuidado em cada detalhe',
   intro: [
-    'O Grupo Salt une experiência, inovação e uma estrutura diferenciada para oferecer tratamentos odontológicos que valorizam estética, funcionalidade e naturalidade. Sob a direção do Dr. Aldo Saltini (CRO-GO 6655), com mais de 20 anos de atuação, o Instituto é pioneiro em odontologia digital em Goiás e reúne recursos tecnológicos e conhecimento técnico para proporcionar uma experiência diferenciada aos pacientes.',
+    'O Grupo Salt une experiência, inovação e uma estrutura diferenciada para oferecer tratamentos odontológicos que valorizam estética, funcionalidade e naturalidade. Sob a direção do Dr. Aldo Saltini (CRO-GO 6.655), com mais de 20 anos de atuação, o Instituto é pioneiro em odontologia digital em Goiás e reúne recursos tecnológicos e conhecimento técnico para proporcionar uma experiência diferenciada aos pacientes.',
     'Além dos tratamentos convencionais, a clínica realiza procedimentos estéticos, como facetas de porcelana e lentes de contato dental, que, em casos selecionados, podem ser concluídos em um único dia.',
   ],
   encontraTitulo: 'O que você encontra por aqui?',
@@ -15,9 +17,9 @@ export const HOME = {
     { titulo: 'Personalização e acabamento', texto: 'peças trabalhadas manualmente para valorizar os detalhes e a naturalidade.' },
     { titulo: 'Uma estrutura completa', texto: 'ambientes projetados para proporcionar conforto durante os atendimentos.' },
   ],
-  experienciaTitulo: 'Uma nova experiência em odontologia',
+  experienciaTitulo: 'Odontologia de alto nível',
   experiencia:
-    'Tecnologia, conhecimento e cuidado se encontram em um espaço que valoriza cada etapa do atendimento. No Grupo Salt, a experiência odontológica é pensada para oferecer conforto, confiança e atenção em cada detalhe.',
+    'Tecnologia, conhecimento e cuidado se encontram em um espaço que valoriza cada etapa do atendimento. No Grupo Salt, a experiência odontológica é pensada para oferecer conforto, confiança e atenção em todas as etapas.',
   cta: 'Quero conhecer os tratamentos',
 } as const;
 
@@ -25,11 +27,11 @@ export const GRUPO = {
   rotulo: 'O Grupo Salt',
   titulo: 'Uma história dedicada à odontologia',
   texto: [
-    'O Grupo Salt nasceu da trajetória do Dr. Aldo Saltini (CRO-GO 6655), ortodontista, endodontista e profissional com mais de 20 anos de atuação em odontologia estética e reabilitação oral.',
+    'O Grupo Salt nasceu da trajetória do Dr. Aldo Saltini (CRO-GO 6.655), ortodontista, endodontista e profissional com mais de 20 anos de atuação em odontologia estética e reabilitação oral.',
     'Pioneiro em odontologia digital em Goiás, construiu uma história marcada pela inovação, pelo aprimoramento técnico e pela busca constante de novas possibilidades na odontologia. Essa visão deu origem a uma estrutura que integra tecnologia avançada, diferentes especialidades e recursos voltados à excelência nos tratamentos.',
     'Hoje, o Grupo Salt reúne experiência, conhecimento e inovação, mantendo o compromisso com uma odontologia moderna, precisa e atenta às necessidades de cada paciente.',
   ],
-  equipeTitulo: 'Conheça nossa equipe:',
+  equipeTitulo: 'Conheça nossos profissionais:',
 } as const;
 
 export const TRATAMENTOS = {
@@ -47,7 +49,7 @@ export const TRATAMENTOS = {
     { nome: 'Tratamento para bruxismo', id: 'bruxismo' },
     { nome: 'Harmonização orofacial', id: 'harmonizacao' },
   ],
-  etapasTitulo: 'Cuidado odontológico em diferentes etapas da vida e necessidades.',
+  etapasTitulo: 'Cuidado odontológico para todos os momentos da sua vida.',
   etapas: [
     'Prevenção e manutenção da saúde bucal',
     'Correção do posicionamento dentário',
@@ -62,8 +64,8 @@ export const COWORKING = {
   rotulo: 'Co-working',
   titulo: 'Precisa de um ambiente profissional para atender no seu ritmo?',
   texto: [
-    'Um ambiente profissional para realizar seus atendimentos, com a liberdade de escolher como e por quanto tempo utilizar o espaço.',
-    'No Co-Working Salt, você pode alugar por dia, semana ou mês, de acordo com as necessidades da sua rotina. Uma alternativa para atender seus pacientes e clientes sem precisar investir na montagem de uma clínica própria.',
+    'Um espaço de alto desempenho, equipado para realizar seus atendimentos, com a liberdade de escolher como e por quanto tempo utilizá-lo.',
+    'No Co-Working Salt, você pode alugar por dia, semana ou mês, de acordo com as necessidades da sua rotina. Uma alternativa para odontólogos, psicólogos, médicos e outros profissionais da saúde atenderem seus pacientes e clientes sem precisar investir na montagem de uma clínica própria.',
   ],
   modalidadesTitulo: 'Qual modalidade de locação combina com sua rotina?',
   modalidades: [
@@ -87,7 +89,7 @@ export const RECORTES = {
   heroLinhas: ['Odontologia digital', 'e cuidado em cada detalhe'],
   heroApoio: 'Pioneiro em odontologia digital em Goiás',
   manifesto:
-    'Sob a direção do Dr. Aldo Saltini (CRO-GO 6655), com mais de 20 anos de atuação, o Instituto é pioneiro em odontologia digital em Goiás e reúne recursos tecnológicos e conhecimento técnico para proporcionar uma experiência diferenciada aos pacientes.',
+    'Sob a direção do Dr. Aldo Saltini (CRO-GO 6.655), com mais de 20 anos de atuação, o Instituto é pioneiro em odontologia digital em Goiás e reúne recursos tecnológicos e conhecimento técnico para proporcionar uma experiência diferenciada aos pacientes.',
   historia1: [
     'O Grupo Salt une experiência, inovação e uma estrutura diferenciada para oferecer tratamentos odontológicos que valorizam estética, funcionalidade e naturalidade.',
     HOME.intro[1],
@@ -96,5 +98,5 @@ export const RECORTES = {
   historia2Titulo: 'Tecnologia a serviço do seu sorriso',
   historia3: [HOME.experiencia, 'Uma estrutura completa, com ambientes projetados para proporcionar conforto durante os atendimentos.'],
   casosSelecionados: 'Facetas e lentes de contato dental, em casos selecionados, podem ser concluídas em um único dia.',
-  bannerTitulo: 'Conforto, confiança e atenção em cada detalhe',
+  bannerTitulo: 'Conforto, confiança e atenção em todas as etapas',
 } as const;

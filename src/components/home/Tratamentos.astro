@@ -9,7 +9,7 @@ import { whats } from '../../data/site';
     <ul class="trat-l" id="trat-l">
       {TRATAMENTOS.lista.map((t, i) => (
         <li class="row-li">
-          <a class="row" href={whats(`Olá! Gostaria de saber mais sobre ${t.nome.toLowerCase()}.`)} target="_blank" rel="noopener">
+          <a class="row" href={whats(`Olá! Vi o site e gostaria de saber mais sobre ${t.nome.toLowerCase()}.`)} target="_blank" rel="noopener">
             <span class="n">{String(i + 1).padStart(2, '0')}</span><span class="t">{t.nome}</span><span class="a" aria-hidden="true">→</span>
           </a>
         </li>

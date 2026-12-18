@@ -10,7 +10,7 @@ export const SITE = {
   responsavel: {
     nome: 'Dr. Aldo Saltini',
     titulo: 'Cirurgião-dentista',
-    cro: 'CRO-GO 6655',
+    cro: 'CRO-GO 6.655',
   },
 } as const;
 
@@ -31,7 +31,7 @@ export const CONTATO = {
   // Aparecida de Goiânia: horário ainda não confirmado, por isso não aparece.
   horario: { unidade: 'Goiânia', texto: 'Segunda a sexta, das 8h às 18h', fechado: 'Sábado e domingo: fechado' },
   redes: {
-    instagram: 'https://www.instagram.com/aldosaltini/',
+    instagram: 'https://www.instagram.com/gruposaltini/',
     facebook: 'https://www.facebook.com/institutoaldosaltini/',
   },
 } as const;
@@ -55,8 +55,8 @@ export const UNIDADES = [
   },
 ] as const;
 
-/** Link de WhatsApp com mensagem pronta. */
-export const whats = (msg = 'Olá! Gostaria de agendar uma avaliação.') =>
+/** Link de WhatsApp com mensagem pronta. Toda mensagem começa com "Olá! Vi o site e" para identificar a origem do lead. */
+export const whats = (msg = 'Olá! Vi o site e gostaria de agendar uma avaliação.') =>
   `https://wa.me/${WHATS_NUMERO}?text=${encodeURIComponent(msg)}`;
 
 export const NAV = [

@@ -4,6 +4,7 @@ descricao: "Se você já sonhou em ter um sorriso deslumbrante, as lentes de con
 data: 2023-08-30
 atualizado: 2023-08-30
 categorias: []
+imagem: ../../assets/blog/os-beneficios-das-lentes-de-contato-dentais-um-tratamento-personalizado.jpg
 ---
 
 Se você já sonhou em ter um sorriso deslumbrante, as lentes de contato dentais podem ser a resposta que você estava procurando. Aqui no Instituto Aldo Saltini, atendemos cada paciente de forma única, resultando em um tratamento personalizado e em sorrisos verdadeiramente radiantes. No blog de hoje vamos entender os benefícios das lentes de contato dentais e como elas podem transformar sua aparência e confiança, acompanhe!
